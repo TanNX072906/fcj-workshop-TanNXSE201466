@@ -16,11 +16,11 @@ pre: " <b> 1.1. </b> "
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | ---- | ---------- | --------------- | ------------------ |
-| 2   | - Attend FCAJ Kick-off meeting, meet mentors and teammates<br>- Review internship guidelines, compliance, and NDA regulations | 14/09/2026 | 14/09/2026 | FCAJ Onboarding Docs |
-| 3   | - Learn cloud computing fundamentals: IaaS, PaaS, SaaS, Cloud deployment models<br>- Survey core AWS service categories: Compute, Storage, Networking, Database, AI/ML | 15/09/2026 | 15/09/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 4   | - Create AWS Free Tier account, configure Root account security (MFA, billing alarm)<br>- Install and configure AWS CLI v2 on Windows, configure credential profiles | 16/09/2026 | 16/09/2026 | AWS CLI Documentation |
-| 5   | - Study Amazon EC2: Instance Types, AMIs, Key Pairs, Security Groups<br>- Launch a Linux EC2 instance and connect via SSH / AWS Systems Manager Session Manager | 17/09/2026 | 17/09/2026 | AWS Compute Guide |
-| 6   | - Deploy Nginx Web Server on EC2<br>- Attach and mount an EBS Volume to EC2<br>- Summarize Week 1 learning and submit weekly progress report | 18/09/2026 | 18/09/2026 | FCAJ Lab Guide Week 1 |
+| 2 | Learn about AWS FCAJ and find teammates to study and work on the project with | 14/09/2026 | 14/09/2026 | |
+| 3 | Explore AWS services, account settings, and the $200 in free credits | 15/09/2026 | 15/09/2026 | https://000001.awsfcaj.com |
+| 4 | Create an AWS Free Tier account and secure the root account with MFA, a billing alarm, and budgets<br>Complete tasks for the remaining $100 in AWS credits while learning about EC2, Lambda, AWS Budgets, and RDS | 16/09/2026 | 16/09/2026 | [Credit strategy](https://000001.awsfcaj.com/3-chiến-lược-nhận-đủ-200-credit/)<br>[Task guide](https://000001.awsfcaj.com/4-hướng-dẫn-chi-tiết-5-nhiệm-vụ-kiếm-tiền/) |
+| 5 | Continue the $20 Bedrock task after AWS Support grants access | 17/09/2026 | 17/09/2026 | AWS Compute Guide |
+| 6 | Create daily and monthly budgets to protect the $200 in credits from charges for resources left running | 18/09/2026 | 18/09/2026 | https://000007.awsfcaj.com |
 
 ### Week 1 Achievements:
 

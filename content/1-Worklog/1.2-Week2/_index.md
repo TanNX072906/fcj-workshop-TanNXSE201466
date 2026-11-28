@@ -15,11 +15,12 @@ pre: " <b> 1.2. </b> "
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | ---- | ---------- | --------------- | ------------------ |
-| 2   | - Study AWS Shared Responsibility Model and cloud security standards<br>- Dissect IAM JSON Policy structure: Version, Statement, Effect, Action, Resource, Condition | 21/09/2026 | 21/09/2026 | AWS IAM Documentation |
-| 3   | - Create IAM Users and User Groups with least-privilege permissions (Dev, Admin, ReadOnly)<br>- Enforce strong IAM Password Policy and mandatory Multi-Factor Authentication (MFA) | 22/09/2026 | 22/09/2026 | IAM Best Practices Guide |
-| 4   | - Learn IAM Roles and EC2 Instance Profiles<br>- Attach an IAM Role to an EC2 instance granting secure S3 access without hardcoded credentials | 23/09/2026 | 23/09/2026 | AWS Security Workshops |
-| 5   | - Explore AWS Organizations concept and Service Control Policies (SCPs)<br>- Configure AWS Budgets with email alerts triggering at $5 threshold | 24/09/2026 | 24/09/2026 | AWS Cost Management Guide |
-| 6   | - Enable AWS CloudTrail multi-region audit trails<br>- Create CloudWatch Alarms for unauthorized Root account console logins<br>- Weekly review with mentor | 25/09/2026 | 25/09/2026 | AWS CloudTrail Docs |
+| 2 | Learn the basics of IAM roles, policies, users, and groups | 21/09/2026 | 21/09/2026 | https://000002.awsfcaj.com |
+| 3 | Create Developer, Admin, and ReadOnly IAM users and sign in as each to understand what their policies allow | 22/09/2026 | 22/09/2026 | IAM Best Practices Guide |
+| 4 | Day off | 23/09/2026 | 23/09/2026 | |
+| 5 | Study subnets, subnetting, VPS, and Amazon VPC | 24/09/2026 | 24/09/2026 | https://000003.awsfcaj.com |
+| 6 | Create a VPC with two public and two private subnets and enable automatic public IP assignment for public subnets | 25/09/2026 | 25/09/2026 | https://000003.awsfcaj.com |
+| 7 | Attend the FCAJ Buildrathon kickoff | 26/09/2026 | 26/09/2026 | https://luma.com/8fe9vvps |
 
 ### Week 2 Achievements:
 
