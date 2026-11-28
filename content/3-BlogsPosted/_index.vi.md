@@ -1,8 +1,8 @@
 ---
 title: "Các bài blogs đã đăng"
-date: 2026-11-29
+date: 2024-01-01
 weight: 3
-chapter: true
+chapter: false
 pre: " <b> 3. </b> "
 ---
 

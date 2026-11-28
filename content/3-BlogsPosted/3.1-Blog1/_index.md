@@ -1,6 +1,6 @@
 ---
 title: "Blog 1: The Journey of Deploying a System to AWS — From HTTP, Domainless HTTPS to 3 Ways of Building a Load Balancer"
-date: 2026-11-29
+date: 2026-11-28
 weight: 1
 chapter: false
 pre: " <b> 3.1. </b> "
