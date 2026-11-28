@@ -1,9 +1,9 @@
 ---
 title: "Blog 2 - Hands-On FinOps on AWS"
 date: 2026-11-29
-weight: 2
+weight: 1
 chapter: false
-pre: " <b> 2.2. </b> "
+pre: " <b> 3.2. </b> "
 ---
 
 # Hands-On FinOps on AWS: Cutting >60% of ECS Fargate & RDS Infrastructure Costs Without Sacrificing Security

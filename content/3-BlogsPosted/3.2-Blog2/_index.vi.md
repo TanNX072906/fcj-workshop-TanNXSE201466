@@ -1,9 +1,9 @@
 ---
 title: "Blog 2 - Thực chiến FinOps trên AWS"
 date: 2026-11-29
-weight: 2
+weight: 1
 chapter: false
-pre: " <b> 2.2. </b> "
+pre: " <b> 3.2. </b> "
 ---
 
 # Thực Chiến FinOps Trên AWS: Cắt Giảm >60% Chi Phí Hạ Tầng ECS Fargate & RDS Mà Không Đánh Đổi Bảo Mật
