@@ -1,5 +1,5 @@
 ---
-title: "Blog 3 - Upload file by Presigned-url S3 from client"
+title: "Blog 3"
 date: 2026-11-28
 weight: 1
 chapter: false

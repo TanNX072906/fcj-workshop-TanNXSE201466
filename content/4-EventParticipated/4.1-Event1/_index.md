@@ -1,126 +1,70 @@
 ---
-title: "Event 1"
-date: 2024-01-01
+title: "Event 1 - Kickoff FCAJ Buildrathon 2026"
+date: 2026-09-26
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+# Summary Report: “Kickoff FCAJ Buildrathon 2026: Code the Future with CMC Global”
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+> 📌 **Event Link:** [Buildrathon Kickoff: Code the Future with CMC Global (Luma)](https://luma.com/8fe9vvps)  
+> 📅 **Date & Time:** 09:00 – 11:20, September 26, 2026  
+> 📍 **Location:** AWS Vietnam Office — 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+> 🙋 **Role:** Attendee  
+
+---
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+- Officially launch the 6-month **FCAJ Buildrathon 2026 (Season 01)** journey for the AI & Cloud community in Vietnam, bringing together over 300 builders.
+- Introduce the Buildrathon goals, format, judging criteria, and an overview of AWS Cloud, Generative AI, and AI Agents.
+- Connect students and aspiring Cloud/AI engineers directly with **CMC Global's HR team** to explore real career opportunities.
+- Share practical insights on designing and building a **Chatbot / AI Agent to assist Support teams** in enterprise environments.
 
-### Speakers
+---
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+### Speakers & Partners
+
+- **CMC Global HR Team:** Shared recruitment directions, open job opportunities, and hosted 1-on-1 career fast-track networking sessions at the event.
+- **Gia Hung:** Shared practical perspectives on the current Cloud/AI job market and what employers look for in candidates.
+- **Lu Hoan Thien (AWS Study Group):** Shared the *"Pay It Forward"* community spirit and the 6-month direction of FCAJ Buildrathon 2026.
+- **Bui Truong Nhat (Tech Lead, CMC Global):** Shared the technical journey of building **Triage Bot** to assist the Support team, from **Idea to Production**.
+
+---
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### 1. FCAJ Buildrathon 2026 Kickoff & Networking (09:00 – 09:45)
+- Overview of **FCAJ Buildrathon 2026 Season 01**: participation guidelines, 6-month roadmap, evaluation criteria, and expectations for building practical solutions on AWS.
+- **Ice-breaking session** allowing attendees to network, share their technical backgrounds, and form teams for upcoming challenges.
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+#### 2. Career Opportunities with CMC Global HR
+- Representatives from **CMC Global's HR team** introduced the company's engineering culture, Cloud/AI projects, and open roles for students, freshers, and junior engineers.
+- **1-on-1 career networking** with CMC Global HR gave attendees direct feedback on resumes, required skills, and fast-track recruitment paths.
 
-#### Transitioning to modern application architecture – Microservices
+#### 3. Technical Deep-Dive by Bui Truong Nhat (Tech Lead, CMC Global) — Triage Bot from Idea to Production
+- **Stage 1 — Idea & Problem Scoping:** Started from the Support team's pain point of manually triaging repetitive tickets. Scoped **Triage Bot** with clear responsibilities: ingesting incoming requests, classifying severity/category, suggesting resolutions from internal docs, and routing to the right owner.
+- **Stage 2 — PoC & Core Technical Architecture:**
+  - **RAG & Knowledge Pipeline:** Normalized historical tickets, runbooks, and FAQs into vector embeddings so the bot retrieves grounded internal context instead of relying on model memory.
+  - **Structured Output & Routing:** Designed strict prompt schemas (JSON) extracting `category`, `severity`, and `confidence_score` for seamless integration with the Support ticketing workflow.
+- **Stage 3 — Production Hardening:**
+  - **Guardrails & Human-in-the-Loop:** Enforced confidence thresholds—when uncertain or handling critical incidents, the bot falls back to human Support engineers with a summarized context to prevent hallucinations.
+  - **Latency, Cost & Security:** Optimized context size and cached frequent queries to lower latency and token costs, while sanitizing sensitive data (PII) before LLM calls.
+  - **Observability & Continuous Evaluation:** Logged interactions, tracked triage accuracy, and collected Support team feedback to iteratively refine prompts and refresh the Knowledge Base.
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+---
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+### Key Takeaways & Outcomes
 
-#### Domain-Driven Design (DDD)
+- **Practical Chatbot / AI Agent mindset:** Learned that an effective Support Chatbot starts with understanding the Support team's workflow, data quality, and output guardrails rather than focusing solely on the model.
+- **Clearer career direction:** Gained concrete insights into what **CMC Global** looks for in Cloud/AI candidates, helping me align my portfolio, projects, and skill preparation.
+- **Real-world engineering lessons:** Technical sharing from Bui Truong Nhat on taking Triage Bot from Idea to Production provided actionable ideas that I can apply directly when integrating GenAI features into **Project F**.
+- **Community networking:** Connected with fellow AWS and AI builders in the First Cloud AI Journey community.
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+---
 
-#### Event-Driven Architecture
+### Event Photos
+![Event photo](/images/4-EventParticipation/event1/image_event1.jpg)
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
-
-### Key Takeaways
-
-#### Design Mindset
-
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
-
-#### Technical Architecture
-
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
-
-### Applying to Work
-
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
-
-### Event Experience
-
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
-
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
-
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
-
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
-
-#### Some event photos
-*Add your event photos here*  
-
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+> Overall, **Kickoff FCAJ Buildrathon 2026** delivered incredible energy alongside 300+ builders, deepened my understanding of how to design a Chatbot for Support teams, and opened up valuable career insights with CMC Global.

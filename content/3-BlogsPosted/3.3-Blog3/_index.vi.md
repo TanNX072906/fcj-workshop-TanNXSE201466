@@ -1,5 +1,5 @@
 ---
-title: "Blog 3 - tải tệp bằng Presigned-url S3 từ Client"
+title: "Blog 3"
 date: 2026-11-28
 weight: 1
 chapter: false

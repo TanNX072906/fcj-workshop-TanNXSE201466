@@ -1,5 +1,5 @@
 ---
-title: "Blog 1: Hành trình đưa hệ thống lên AWS — Từ HTTP, HTTPS không cần domain đến 3 cách làm Load Balancer"
+title: "Blog 1"
 date: 2026-11-28
 weight: 1
 chapter: false

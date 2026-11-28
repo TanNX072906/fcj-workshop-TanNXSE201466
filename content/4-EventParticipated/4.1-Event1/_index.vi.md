@@ -1,125 +1,63 @@
 ---
-title: "Event 1"
-date: 2024-01-01
+title: "Event 1 - Kickoff FCAJ Buildrathon 2026"
+date: 2026-09-26
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# Bài thu hoạch “Kickoff FCAJ Buildrathon 2026: Code the Future with CMC Global”
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+> 📌 **Link sự kiện:** [Buildrathon Kickoff: Code the Future with CMC Global (Luma)](https://luma.com/8fe9vvps)  
+> 📅 **Thời gian:** 09:00 – 11:20, ngày 26/09/2026  
+> 📍 **Địa điểm:** Văn phòng AWS Việt Nam — Tầng 26, tòa nhà Bitexco Financial Tower, số 02 đường Hải Triều, phường Sài Gòn, TP. Hồ Chí Minh  
+> 🙋 **Vai trò:** Người tham dự  
+
+---
 
 ### Mục Đích Của Sự Kiện
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+- Chính thức khởi động hành trình **FCAJ Buildrathon 2026 (Season 01)** kéo dài 6 tháng dành cho cộng đồng AI & Cloud tại Việt Nam, quy tụ hơn 300 builders tham dự.
+- Giới thiệu mục tiêu, thể lệ, tiêu chí đánh giá của Buildrathon cũng như tổng quan ứng dụng AWS Cloud, Generative AI và AI Agents.
+- Kết nối trực tiếp sinh viên và các bạn trẻ theo đuổi Cloud/AI với ban nhân sự **CMC Global** để tìm hiểu cơ hội nghề nghiệp thực tế.
+- Chia sẻ kinh nghiệm thực chiến về tư duy thiết kế và quá trình xây dựng **Chatbot / AI Agent hỗ trợ đội ngũ Support** trong môi trường doanh nghiệp.
 
-### Danh Sách Diễn Giả
+---
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+### Diễn Giả & Đơn Vị Đồng Hành
+
+- **Ban Nhân Sự CMC Global:** Chia sẻ định hướng tuyển dụng, các cơ hội vị trí công việc (job opportunities) và kết nối 1-1 (*Fast-track sự nghiệp*) ngay tại sự kiện.
+- **Anh Gia Hưng:** chia sẻ về góc nhìn thực tế về thị trường việc làm hiện nay
+- **Lữ Hoàn Thiện** 
+- **Bùi Trường Nhật - CMC Global Tech Lead** chia sẻ về quá trình thực hiện Triage Bot, từ Idea đến Production  
+
+---
 
 ### Nội Dung Nổi Bật
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+#### 1. Khởi động FCAJ Buildrathon 2026 & Giao lưu kết nối (09:00 – 09:45)
+- Giới thiệu bức tranh tổng thể của chương trình **FCAJ Buildrathon 2026 Season 01**: cách thức tham gia, lộ trình 6 tháng, tiêu chí chấm điểm và định hướng xây dựng sản phẩm thực chiến trên AWS.
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+#### 2. Cơ hội nghề nghiệp cùng Ban Nhân Sự CMC Global
+- Đại diện bộ phận nhân sự **CMC Global** giới thiệu về môi trường làm việc, các dự án công nghệ Cloud/AI và những vị trí tuyển dụng dành cho sinh viên, Fresher và Junior Engineers.
+- Hoạt động **kết nối 1-1 cùng đội ngũ HR CMC Global** giúp người tham dự trao đổi trực tiếp về CV, kỹ năng cần chuẩn bị và lộ trình *fast-track* cơ hội việc làm.
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+#### 3. Chia sẻ kỹ thuật từ anh Bùi Trường Nhật (Tech Lead, CMC Global) — Hành trình Triage Bot từ Idea đến Production
+- Xuất phát từ pain point khi các bộ phận làm việc ở các quốc gia có các khung giờ khác nhau, các ticket được gửi từ Úc trong giờ làm việc thì khi đó tại Việt Nam là khi lúc đêm khuya. Thay vì dùng AI làm mọi thứ, xác định rõ phạm vi của **Triage Bot**: tự động tiếp nhận, phân loại mức độ ưu tiên/nhóm lỗi, gợi ý hướng xử lý từ kho tài liệu nội bộ và chuyển tiếp đúng người phụ trách.
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+---
 
-#### Domain-Driven Design (DDD)
+### Những Gì Học Được & Giá Trị Đạt Được
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+- **Tư duy xây dựng Chatbot / AI Agent thực tế:** Hiểu rằng một Chatbot hỗ trợ đội ngũ Support hiệu quả cần bắt đầu từ quy trình nghiệp vụ của Support, chất lượng dữ liệu tri thức và khả năng kiểm soát đầu ra, chứ không chỉ tập trung vào model.
+- **Định hướng nghề nghiệp rõ ràng hơn:** Nắm bắt được yêu cầu thực tế từ **CMC Global** đối với các vị trí Cloud/AI, từ đó biết cách chuẩn bị hồ sơ, dự án cá nhân và kỹ năng phù hợp.
+- **Kinh nghiệm thực chiến từ chuyên gia:** Những chia sẻ kỹ thuật của anh Bùi Trường Nhật về quá trình đưa Triage Bot từ Idea đến Production giúp mình có thêm góc nhìn thực tế để áp dụng vào việc thiết kế hệ thống và sử dụng GenAI trong đồ án **Project F**.
+- **Mở rộng mạng lưới cộng đồng:** Kết nối với nhiều bạn bè cùng đam mê AWS và AI trong cộng đồng First Cloud AI Journey.
 
-#### Event-Driven Architecture
+---
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+### Một số hình ảnh khi tham gia sự kiện
+![Ảnh tại sự kiện](/images/4-EventParticipation/event1/image_event1.jpg)
 
-#### Compute Evolution
-
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
-
-#### Amazon Q Developer
-
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
-
-### Những Gì Học Được
-
-#### Tư Duy Thiết Kế
-
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
-
-#### Kiến Trúc Kỹ Thuật
-
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
-
-#### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
-
-### Ứng Dụng Vào Công Việc
-
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
-
-### Trải nghiệm trong event
-
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
-
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
-
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
-
-#### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+> Tổng kết lại, **Kickoff FCAJ Buildrathon 2026** không chỉ mang đến năng lượng bùng nổ đầu mùa với hơn 300 builders mà còn giúp mình hiểu sâu hơn cách tư duy khi xây dựng một Chatbot hỗ trợ đội ngũ Support và mở ra nhiều định hướng nghề nghiệp giá trị cùng CMC Global.

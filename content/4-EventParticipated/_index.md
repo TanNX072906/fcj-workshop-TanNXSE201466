@@ -23,14 +23,16 @@ pre: " <b> 4. </b> "
 
 During my internship, I participated in two events. Each one was a memorable experience that provided new, interesting, and useful knowledge, along with gifts and wonderful moments.
 
-### [Event 1](4.1-Event1/)  
-&emsp;**Event Name:** GenAI-powered App-DB Modernization workshop  
+### [Event 1 - Kickoff FCAJ Buildrathon 2026: Code the Future with CMC Global](4.1-Event1/)  
+&emsp;**Event Name:** Kickoff FCAJ Buildrathon 2026 (Season 01): Code the Future with CMC Global  
 
-&emsp;**Date & Time:** 09:00, August 13, 2025  
+&emsp;**Date & Time:** 09:00 – 11:20, September 26, 2026  
 
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+&emsp;**Location:** AWS Vietnam Office — 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
 
 &emsp;**Role:** Attendee  
+
+&emsp;**Event Link:** https://luma.com/8fe9vvps  
 
 ---
 

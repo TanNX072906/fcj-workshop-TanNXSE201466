@@ -1,5 +1,5 @@
 ---
-title: "Blog 2 - Hands-On FinOps on AWS"
+title: "Blog 2"
 date: 2026-11-28
 weight: 1
 chapter: false
