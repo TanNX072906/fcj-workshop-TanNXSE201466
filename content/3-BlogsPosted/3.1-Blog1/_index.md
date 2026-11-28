@@ -12,7 +12,7 @@ I have a small system consisting of a frontend (FE) and a backend (BE). This pos
 
 > 📌 **Original post link:** [View post on AWS Study Group VN](https://www.facebook.com/groups/awsstudygroupfcj) *(Note: The post is published in the internal First Cloud AI Journey community group)*
 
-![Screenshot of the post published in the Group](../images/3-blogs/blog1/blog1-post.png)
+![Screenshot of the post published in the Group](../../../static/images/3-blogs/blog1/blog1-post.png)
 
 ---
 
@@ -53,7 +53,7 @@ But as soon as I started implementing it, I ran straight into 3 issues:
 
 I scrapped this idea in a heartbeat.
 
-![Approach 1: Direct Load Balancing on Frontend (Client-Side Round-Robin)](../images/3-blogs/blog1/image1.jpg)
+![Approach 1: Direct Load Balancing on Frontend (Client-Side Round-Robin)](../../../static/images/3-blogs/blog1/image1.jpg)
 
 #### Approach 2: Self-Hosting Nginx as a Reverse Proxy / Load Balancer on EC2
 Abandoning client-side load balancing, I moved traffic routing back to the BE tier. I spun up an extra small EC2 instance running **Nginx** as an intermediary gateway; CloudFront would point `/api/*` solely to this Nginx instance, and Nginx would then distribute traffic to the 2 BE instances sitting in the inner subnet.
@@ -81,7 +81,7 @@ server {
 
 Testing with Nginx 1.24 showed it ran very smoothly: I abruptly shut down one BE instance, fired 10 continuous requests, and still got `200` responses consistently; after turning it back on and waiting 10 seconds (`fail_timeout`), that node automatically rejoined the rotation, and original headers like `X-Forwarded-Proto` were preserved.
 
-![Approach 2: Self-Hosted EC2 Running Nginx as Reverse Proxy / Load Balancer](../images/3-blogs/blog1/image2.jpg)
+![Approach 2: Self-Hosted EC2 Running Nginx as Reverse Proxy / Load Balancer](../../../static/images/3-blogs/blog1/image2.jpg)
 
 After using it for a while, I realized this setup still had drawbacks:
 - **Passive health checks:** The open-source version of Nginx only knows a node is dead when an actual user request hits it and fails, rather than proactively pinging beforehand to avoid it.
@@ -93,7 +93,7 @@ To thoroughly solve the two weaknesses of self-hosted Nginx, I decided to replac
 - **Managed & Multi-AZ:** AWS manages it automatically, distributes the ALB across multiple Availability Zones (AZs), and scales it automatically with traffic—no more worrying about a single intermediary server crashing.
 - **Tighter security:** The Security Group of the 2 BE EC2 instances only needs to open port `8080` exclusively to the ALB's Security Group (`sg-alb`), blocking all direct external access.
 
-![Approach 3: Using AWS Application Load Balancer (ALB) Combined with CloudFront](../images/3-blogs/blog1/image3.jpg)
+![Approach 3: Using AWS Application Load Balancer (ALB) Combined with CloudFront](../../../static/images/3-blogs/blog1/image3.jpg)
 
 ---
 

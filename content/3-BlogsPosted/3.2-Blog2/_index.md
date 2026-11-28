@@ -10,7 +10,7 @@ pre: " <b> 3.2. </b> "
 
 > 📌 **Original post link:** [View post on AWS Study Group VN](https://www.facebook.com/groups/awsstudygroupfcj) *(Note: The post is published in the internal First Cloud AI Journey community group)*
 
-![Screenshot of the published FinOps post](../images/3-blogs/blog2/blog2-post.png)
+![Screenshot of the published FinOps post](../../../static/images/3-blogs/blog2/blog2-post.png)
 
 ---
 
@@ -70,4 +70,4 @@ After AWS began charging `$0.005/hour` for every Public IPv4 address, the team a
 
 By applying FinOps discipline combined with setting up automated spending alerts via **AWS Budgets**, the total operating cost across all 15 AWS services dropped from an estimated **>$110/month** down to **~$0 – $30/month** (when combining Free Tier/Credits) while preserving the full CloudFront + WAF perimeter defense, GitHub OIDC authentication, and Multi-AZ Auto Scaling capability.
 
-![Chart or summary table of costs before and after FinOps optimization](../images/3-blogs/blog2/image1.jpg)
+![Chart or summary table of costs before and after FinOps optimization](../../../static/images/3-blogs/blog2/image1.jpg)

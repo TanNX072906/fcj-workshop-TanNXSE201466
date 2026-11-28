@@ -10,7 +10,7 @@ pre: " <b> 3.2. </b> "
 
 > 📌 **Link bài viết gốc:** [Xem bài đăng trên AWS Study Group VN](https://www.facebook.com/groups/awsstudygroupfcj) *(Lưu ý: Bài viết được đăng tải trong Group cộng đồng nội bộ First Cloud AI Journey)*
 
-![Ảnh chụp màn hình bài viết FinOps đã đăng](../images/3-blogs/blog2/blog2-post.png)
+![Ảnh chụp màn hình bài viết FinOps đã đăng](../../../static/images/3-blogs/blog2/blog2-post.png)
 
 ---
 
@@ -70,4 +70,4 @@ Sau khi AWS tính phí `$0.005/giờ` cho mọi địa chỉ Public IPv4, nhóm 
 
 Nhờ áp dụng kỷ luật FinOps kết hợp thiết lập cảnh báo chi tiêu tự động qua **AWS Budgets**, tổng chi phí vận hành của toàn bộ 15 dịch vụ AWS trên đã giảm từ mức dự kiến **>$110/tháng** xuống còn **~$0 – $30/tháng** (khi kết hợp Free Tier/Credits) mà vẫn giữ trọn vẹn lớp phòng thủ CloudFront + WAF, xác thực GitHub OIDC và khả năng Auto Scaling đa AZ.
 
-![Biểu đồ hoặc bảng tổng hợp chi phí trước và sau khi tối ưu FinOps](../images/3-blogs/blog2/image1.jpg)
+![Biểu đồ hoặc bảng tổng hợp chi phí trước và sau khi tối ưu FinOps](../../../static/images/3-blogs/blog2/image1.jpg)

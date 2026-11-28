@@ -65,6 +65,6 @@ pre: " <b> 4.1. </b> "
 ---
 
 ### Event Photos
-![Event photo](/images/4-EventParticipation/event1/image_event1.jpg)
+![Event photo](../../../static/images/4-EventParticipation/event1/image_event1.jpg)
 
 > Overall, **Kickoff FCAJ Buildrathon 2026** delivered incredible energy alongside 300+ builders, deepened my understanding of how to design a Chatbot for Support teams, and opened up valuable career insights with CMC Global.

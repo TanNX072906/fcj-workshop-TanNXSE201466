@@ -12,7 +12,7 @@ Mình có một hệ thống nhỏ gồm frontend (FE) và backend (BE). Bài n�
 
 > 📌 **Link bài viết gốc:** [Xem bài đăng trên AWS Study Group VN](https://www.facebook.com/groups/awsstudygroupfcj) *(Lưu ý: Bài viết được đăng tải trong Group cộng đồng nội bộ First Cloud AI Journey)*
 
-![Ảnh chụp màn hình bài viết đã đăng trên Group](../images/3-blogs/blog1/blog1-post.png)
+![Ảnh chụp màn hình bài viết đã đăng trên Group](../../../static/images/3-blogs/blog1/blog1-post.png)
 
 ---
 
@@ -53,7 +53,7 @@ Nhưng vừa bắt tay vào làm thì vấp ngay 3 vấn đề:
 
 Mình dẹp ý tưởng này ngay trong vòng một nốt nhạc.
 
-![Cách 1: Chia tải trực tiếp ở Frontend (Client-Side Round-Robin)](../images/3-blogs/blog1/image1.jpg)
+![Cách 1: Chia tải trực tiếp ở Frontend (Client-Side Round-Robin)](../../../static/images/3-blogs/blog1/image1.jpg)
 
 #### Cách 2: Tự dựng Nginx làm Reverse Proxy / Load Balancer trên EC2
 Bỏ hướng chia tải ở FE, mình gom việc điều phối về tầng BE. Mình dựng thêm một con EC2 nhỏ chạy **Nginx** làm cổng trung gian, CloudFront sẽ chỉ trỏ `/api/*` vào duy nhất con Nginx này, rồi Nginx mới chia tải vào 2 con BE nằm ở subnet bên trong.
@@ -81,7 +81,7 @@ server {
 
 Test thử với Nginx 1.24 thấy chạy rất mượt: mình thử tắt đột ngột một con BE, bắn liên tục 10 request vẫn trả về `200` đều tăm tắp; bật lại sau 10 giây (`fail_timeout`) thì node đó tự động quay lại vòng xoay, các header gốc như `X-Forwarded-Proto` cũng được giữ nguyên.
 
-![Cách 2: Tự dựng EC2 chạy Nginx làm Reverse Proxy / Load Balancer](../images/3-blogs/blog1/image2.jpg)
+![Cách 2: Tự dựng EC2 chạy Nginx làm Reverse Proxy / Load Balancer](../../../static/images/3-blogs/blog1/image2.jpg)
 
 Dùng một lúc thì mình nhận ra mô hình này vẫn còn cấn:
 - **Health check bị động:** Bản Nginx open-source chỉ biết node chết khi có request thật của người dùng đâm vào và bị lỗi, chứ không tự ping trước để né.
@@ -93,7 +93,7 @@ Dùng một lúc thì mình nhận ra mô hình này vẫn còn cấn:
 - **Managed & Multi-AZ:** AWS tự quản lý, tự phân tán ALB qua nhiều Availability Zone (AZ) và tự co giãn theo lượng truy cập, không còn cảnh nơm nớp lo sập một con server trung gian.
 - **Bảo mật chặt hơn:** Security Group của 2 con EC2 BE chỉ cần mở cổng `8080` cho duy nhất Security Group của ALB (`sg-alb`), chặn đứng mọi truy cập trực tiếp từ bên ngoài.
 
-![Cách 3: Sử dụng AWS Application Load Balancer (ALB) kết hợp CloudFront](../images/3-blogs/blog1/image3.jpg)
+![Cách 3: Sử dụng AWS Application Load Balancer (ALB) kết hợp CloudFront](../../../static/images/3-blogs/blog1/image3.jpg)
 
 ---
 

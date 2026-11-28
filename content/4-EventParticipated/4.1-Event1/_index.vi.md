@@ -58,6 +58,6 @@ pre: " <b> 4.1. </b> "
 ---
 
 ### Một số hình ảnh khi tham gia sự kiện
-![Ảnh tại sự kiện](/images/4-EventParticipation/event1/image_event1.jpg)
+![Ảnh tại sự kiện](../../../static/images/4-EventParticipation/event1/image_event1.jpg)
 
 > Tổng kết lại, **Kickoff FCAJ Buildrathon 2026** không chỉ mang đến năng lượng bùng nổ đầu mùa với hơn 300 builders mà còn giúp mình hiểu sâu hơn cách tư duy khi xây dựng một Chatbot hỗ trợ đội ngũ Support và mở ra nhiều định hướng nghề nghiệp giá trị cùng CMC Global.
