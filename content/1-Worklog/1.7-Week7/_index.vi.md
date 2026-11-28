@@ -1,59 +1,29 @@
 ---
-title: "Worklog Tuần 7"
+title: "Tuần 7 - Điện toán không máy chủ & Kiến trúc hướng sự kiện (Serverless)"
 date: 2024-01-01
-weight: 1
+weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 7:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Nắm vững triết lý Serverless Computing: Không quản lý hạ tầng, tự động mở rộng, Pay-per-use.
+* Thực hành viết và triển khai AWS Lambda functions bằng Python runtime.
+* Tích hợp Amazon API Gateway, AWS Lambda và DynamoDB để tạo hệ thống RESTful API hoàn chỉnh.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --------- | ------------ | --------------- | -------------- |
+| 2   | - Tìm hiểu kiến trúc Serverless trên AWS: Lambda execution environment, cold start, concurrency, timeout, memory allocation<br>- So sánh chi phí giữa EC2 vs Serverless | 26/10/2026 | 26/10/2026 | AWS Lambda Documentation |
+| 3   | - Tạo Lambda Function đầu tiên bằng Python<br>- Thiết lập IAM Execution Role cấp quyền ghi log vào CloudWatch Logs và truy cập DynamoDB | 27/10/2026 | 27/10/2026 | AWS Serverless Workshop |
+| 4   | - Tìm hiểu Amazon API Gateway: HTTP API vs REST API, Methods, Resources, CORS configuration<br>- Tạo API Gateway làm entrypoint gọi vào Lambda Function | 28/10/2026 | 28/10/2026 | Amazon API Gateway Guide |
+| 5   | - Xây dựng bộ REST API hoàn chỉnh cho bài toán Quản lý công việc (CRUD Todos) với API Gateway + Lambda + DynamoDB<br>- Kiểm thử API bằng Postman và kiểm tra CORS | 29/10/2026 | 29/10/2026 | Serverless CRUD Tutorial |
+| 6   | - Tìm hiểu kiến trúc Event-Driven: Amazon SNS (Publish/Subscribe), Amazon SQS (Message Queuing)<br>- Cấu hình SQS làm trigger kích hoạt Lambda xử lý bất đồng bộ<br>- Báo cáo tuần 7 | 30/10/2026 | 30/10/2026 | AWS Event-Driven Guide |
 
 ### Kết quả đạt được tuần 7:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Làm chủ quy trình phát triển và kiểm thử ứng dụng Serverless bằng AWS Lambda.
+* Triển khai thành công hệ thống Serverless REST API đầy đủ tính năng CRUD không cần quản lý máy chủ.
+* Hiểu sâu về kiến trúc khớp nối lỏng (Loosely Coupled Architecture) với hàng đợi SQS và SNS.
+* Giảm thiểu 100% chi phí máy chủ nhàn rỗi nhờ mô hình tính phí theo lượt gọi.

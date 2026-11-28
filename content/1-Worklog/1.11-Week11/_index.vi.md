@@ -1,59 +1,30 @@
 ---
-title: "Worklog Tuần 11"
+title: "Tuần 11 - Xây dựng ứng dụng GenAI & Kiến trúc RAG (Retrieval-Augmented Generation)"
 date: 2024-01-01
-weight: 2
+weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 11:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Hiểu bản chất của hiện tượng ảo giác (Hallucination) của LLMs và giải pháp khắc phục bằng kiến trúc RAG.
+* Tìm hiểu cách thức hoạt động của Vector Embeddings và Vector Database (Amazon OpenSearch Serverless).
+* Cấu hình Amazon Bedrock Knowledge Bases để xây dựng hệ thống hỏi đáp dữ liệu tài liệu nội bộ.
+* Hoàn thiện bản nháp đề xuất (Proposal) và nội dung các bài thực hành cho Workshop.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --------- | ------------ | --------------- | -------------- |
+| 2   | - Nghiên cứu kiến trúc RAG: Chunking, Embedding Model (Amazon Titan Embeddings), Vector Search, Prompt Augmentation<br>- So sánh Fine-tuning vs RAG | 23/11/2026 | 23/11/2026 | AWS RAG Architectural Pattern |
+| 3   | - Chuẩn bị bộ tài liệu PDF hướng dẫn quy trình nội bộ của doanh nghiệp và upload lên Amazon S3<br>- Khởi tạo Amazon Bedrock Knowledge Base liên kết với S3 Bucket và tự động tạo vector index trên Amazon OpenSearch Serverless | 24/11/2026 | 24/11/2026 | Bedrock Knowledge Bases Guide |
+| 4   | - Thực hiện đồng bộ dữ liệu (Sync Data Source) và kiểm tra khả năng trích xuất trích dẫn (Citations) trực tiếp trên Bedrock Console<br>- Viết script Python truy vấn `RetrieveAndGenerate` API | 25/11/2026 | 25/11/2026 | Bedrock Knowledge Bases SDK |
+| 5   | - Thiết kế giao diện web chat đơn giản (sử dụng Streamlit / React) kết nối backend Serverless xử lý câu hỏi người dùng<br>- Đánh giá độ chính xác của câu trả lời dựa trên tài liệu | 26/11/2026 | 26/11/2026 | Fullstack GenAI Tutorial |
+| 6   | - Biên soạn đề cương chi tiết cho bài Workshop: Mục tiêu, Kiến trúc, Các bước thực hành, Dọn dẹp tài nguyên<br>- Gửi bản nháp Workshop cho Mentor review | 27/11/2026 | 27/11/2026 | FCAJ Workshop Draft Review |
 
 ### Kết quả đạt được tuần 11:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Hiểu thấu đáo và triển khai thành công mô hình RAG hiện đại nhất trên nền tảng AWS.
+* Tự động hóa toàn bộ luồng xử lý từ tài liệu thô trong S3 đến cơ sở dữ liệu vector hóa.
+* Xây dựng thành công ứng dụng chatbot trả lời chính xác dựa trên dữ liệu riêng của tổ chức có trích dẫn nguồn.
+* Hoàn thiện khung bài Workshop chất lượng cao sẵn sàng cho buổi thuyết trình tổng kết.

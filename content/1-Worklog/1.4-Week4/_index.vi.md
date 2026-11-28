@@ -1,59 +1,29 @@
 ---
-title: "Worklog Tuần 4"
+title: "Tuần 4 - Giải pháp lưu trữ dữ liệu (Amazon S3, EBS, EFS)"
 date: 2024-01-01
-weight: 1
+weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 4:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Hiểu sâu về các dịch vụ lưu trữ chính của AWS: Object Storage (S3), Block Storage (EBS), File Storage (EFS).
+* Thực hành cấu hình Amazon S3: Bucket Policies, Static Website Hosting, Lifecycle Rules, Versioning.
+* Triển khai hệ thống file chia sẻ đồng thời cho nhiều EC2 instances với Amazon EFS.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --------- | ------------ | --------------- | -------------- |
+| 2   | - Tìm hiểu các tầng lưu trữ Amazon S3 Storage Classes (Standard, Intelligent-Tiering, Glacier, Deep Archive)<br>- So sánh chi phí và SLA phục hồi dữ liệu | 05/10/2026 | 05/10/2026 | AWS S3 Documentation |
+| 3   | - Thực hành tạo S3 Bucket, cấu hình Versioning và S3 Lifecycle Policy tự động chuyển tier sau 30 ngày<br>- Bật tính năng S3 Server-Side Encryption (SSE-S3 và SSE-KMS) | 06/10/2026 | 06/10/2026 | S3 Storage Optimization Guide |
+| 4   | - Cấu hình Amazon S3 Static Website Hosting để deploy trang web tĩnh cá nhân<br>- Cấu hình S3 Bucket Policy cho phép public read access an toàn theo chuẩn mới của AWS | 07/10/2026 | 07/10/2026 | AWS Static Web Hosting Tutorial |
+| 5   | - Tìm hiểu Amazon Elastic File System (EFS): Cấu trúc phân tán, Mount Targets theo Availability Zone<br>- Tạo EFS File System và gắn đồng thời lên 2 EC2 instances nằm ở 2 subnet khác nhau | 08/10/2026 | 08/10/2026 | Amazon EFS User Guide |
+| 6   | - Thực hiện bài lab so sánh hiệu năng và kịch bản sử dụng giữa EBS vs EFS vs S3<br>- Viết bài nháp blog kỹ thuật về S3 Lifecycle Rules | 09/10/2026 | 09/10/2026 | AWS Cloud Journey Blog draft |
 
 ### Kết quả đạt được tuần 4:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Làm chủ toàn diện dịch vụ lưu trữ đám mây đối tượng Amazon S3 và chiến lược tối ưu chi phí.
+* Triển khai thành công Static Website Hosting trực tiếp trên S3.
+* Cấu hình và kiểm thử thành công hệ thống chia sẻ file Amazon EFS Multi-AZ.
+* Tích lũy tư duy lựa chọn giải pháp lưu trữ tối ưu theo từng bài toán thực tế của doanh nghiệp.

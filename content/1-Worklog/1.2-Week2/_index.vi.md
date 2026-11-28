@@ -1,59 +1,30 @@
 ---
-title: "Worklog Tuần 2"
+title: "Tuần 2 - Bảo mật, Định danh & Quản trị tài khoản (IAM & Governance), và hệ thống mạng"
 date: 2024-01-01
-weight: 1
+weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 2:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Nắm vững các nguyên tắc bảo mật then chốt của AWS (Shared Responsibility Model, Least Privilege).
+* Làm chủ dịch vụ AWS Identity and Access Management (IAM): Users, Groups, Roles, Policies.
+* Tìm hiểu về VPC
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --------- | ------------ | --------------- | -------------- |
+| 2   | - Tìm hiểu tổng quan về IAM (Role, Policy, User, User Group)| 21/09/2026 | 21/09/2026 | https://000002.awsfcaj.com |
+| 3   | - Tạo các IAM User cho thành viên theo từng vai trò (Developer, Admin, ReadOnly) và thử đăng nhập vào để tìm hiểu rõ hơn về phạm vi của các policies| 22/09/2026 | 22/09/2026 | IAM Best Practices Guide |
+| 4   | Day Off| 23/09/2026 | 23/09/2026 |https://000002.awsfcaj.com |
+| 5   | - Học và tìm hiểu thêm về mạng subnet, chia subnet, VPS, AWS VPC | 24/09/2026 | 24/09/2026 | https://000003.awsfcaj.com |
+| 6   | - Thực nghiệm tạo VPC, chia các subnet (Public 1 - 2, Private 1 - 2)<br>- Thiết lập tự động cấp Public IP cho public subnets| 25/09/2026 | 25/09/2026 | https://000003.awsfcaj.com |
+| 7   | - Tham dự event Fick-off Buildrathon | 26/09/2026 | 26/09/2026| https://luma.com/8fe9vvps| 
 
 ### Kết quả đạt được tuần 2:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Hiểu sâu sắc và áp dụng chuẩn nguyên tắc đặc quyền tối thiểu (Least Privilege).
+* Xây dựng thành công hệ thống IAM User, Group, Custom Policy.
+* Cấu hình AWS Budgets kiểm soát chi phí thực tập an toàn và tránh phát sinh phí ngoài ý muốn.
+* Hiểu rõ hơn về chương trình sau buổi kick-off và những chia sẻ của anh Gia Hưng

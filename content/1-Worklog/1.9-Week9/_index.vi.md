@@ -1,59 +1,29 @@
 ---
-title: "Worklog Tuần 9"
+title: "Tuần 9 - Tự động hóa hạ tầng (IaC) & Quy trình CI/CD"
 date: 2024-01-01
-weight: 1
+weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 9:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Hiểu tầm quan trọng của Infrastructure as Code (IaC) trong chuẩn hóa và tự động hóa đám mây.
+* Làm quen và thực hành định nghĩa hạ tầng bằng AWS CloudFormation hoặc Terraform.
+* Xây dựng quy trình CI/CD tự động hóa kiểm thử và triển khai mã nguồn với GitHub Actions / AWS CodePipeline.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --------- | ------------ | --------------- | -------------- |
+| 2   | - Tìm hiểu nguyên lý IaC: Khả năng lặp lại, kiểm soát phiên bản, loại bỏ lỗi thủ công<br>- Học cú pháp AWS CloudFormation template (YAML): Parameters, Resources, Outputs | 09/11/2026 | 09/11/2026 | AWS CloudFormation Guide |
+| 3   | - Viết CloudFormation template tự động hóa khởi tạo toàn bộ hạ tầng VPC, Subnets, EC2 Web Server<br>- Thực hiện deploy stack qua AWS Management Console và AWS CLI | 10/11/2026 | 10/11/2026 | CloudFormation Hands-on Labs |
+| 4   | - Tìm hiểu quy trình DevOps CI/CD: Continuous Integration, Continuous Delivery/Deployment<br>- Khảo sát bộ dịch vụ AWS Developer Tools: CodeCommit, CodeBuild, CodeDeploy, CodePipeline | 11/11/2026 | 11/11/2026 | AWS DevOps Whitepapers |
+| 5   | - Tạo GitHub Actions workflow tự động chạy Unit Test mỗi khi có pull request / push code<br>- Tự động build Docker Image và cập nhật ECS Service thông qua AWS Credentials an toàn (OIDC) | 12/11/2026 | 12/11/2026 | GitHub Actions AWS Integration |
+| 6   | - Kiểm thử toàn trình: Chỉnh sửa mã nguồn ứng dụng trên máy cá nhân, push lên Git, theo dõi pipeline chạy tự động và website tự cập nhật phiên bản mới<br>- Báo cáo tuần 9 | 13/11/2026 | 13/11/2026 | FCAJ Lab Report Week 9 |
 
 ### Kết quả đạt được tuần 9:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Chuyển dịch thành công từ cấu hình hạ tầng thủ công (ClickOps) sang quản lý bằng mã nguồn (IaC).
+* Nắm vững kỹ năng xây dựng CloudFormation templates khởi tạo hạ tầng chỉ trong vài phút.
+* Thiết lập thành công quy trình tự động hóa CI/CD hiện đại từ Git repository đến môi trường production.
+* Nâng cao đáng kể tốc độ phát hành và độ tin cậy của phần mềm.

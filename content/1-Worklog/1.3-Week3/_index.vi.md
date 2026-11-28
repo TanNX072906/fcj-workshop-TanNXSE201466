@@ -1,59 +1,29 @@
 ---
-title: "Worklog Tuần 3"
+title: "Tuần 3 - Thiết kế mạng đám mây với Amazon VPC"
 date: 2024-01-01
-weight: 1
+weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 3:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Nắm vững kiến trúc mạng cơ bản trong AWS: Amazon Virtual Private Cloud (VPC), Subnets, CIDR block.
+* Hiểu và thực hành cấu hình Internet Gateway, Route Tables, NAT Gateway cho môi trường Multi-AZ.
+* Phân biệt và áp dụng tường lửa ảo Security Groups (Stateful) và Network ACLs (Stateless).
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --------- | ------------ | --------------- | -------------- |
+| 2   | - Tìm hiểu khái niệm CIDR block, trong môi trường Cloud<br>- Lập kế hoạch phân bổ IP cho 1 VPC tiêu chuẩn (10.0.0.0/16) gồm 2 Public Subnet và 2 Private Subnet trên 2 AZs | 28/09/2026 | 28/09/2026 | https://000003.awsfcaj.com |
+| 3   | - Thực hành tạo Custom VPC bằng AWS Console<br>- Tạo Internet Gateway (IGW) và gắn vào VPC; cấu hình Public Route Table định tuyến ra IGW (0.0.0.0/0) | 29/09/2026 | 29/09/2026 | https://000003.awsfcaj.com |
+| 4   | - Khởi tạo NAT Gateway đặt tại Public Subnet<br>- Cấu hình Private Route Table trỏ traffic Internet ra NAT Gateway giúp máy chủ Private Subnet cập nhật phần mềm an toàn | 30/09/2026 | 30/09/2026 | VPC Routing Guide |
+| 5   | - Thực hành kiểm thử: Đặt 1 Bastion Host tại Public Subnet và 1 Web Server nội bộ tại Private Subnet<br>- Cấu hình SSH forwarding và kiểm tra kết nối từ ngoài internet vào máy chủ nội bộ an toàn | 01/10/2026 | 01/10/2026 | AWS Security Bastion Patterns |
+| 6   | - Tìm hiểu VPC Flow Logs và VPC Endpoints (Gateway vs Interface Endpoints)<br>- Viết tài liệu sơ đồ mạng tuần 3 và chia sẻ cùng nhóm | 02/10/2026 | 02/10/2026 | AWS Well-Architected Framework |
 
 ### Kết quả đạt được tuần 3:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Thiết kế và triển khai hoàn chỉnh một mô hình Multi-AZ Custom VPC chuẩn AWS Well-Architected.
+* Vận hành thành thạo cơ chế định tuyến qua Internet Gateway và NAT Gateway.
+* Làm chủ quy trình truy cập máy chủ an toàn qua Bastion Host / Jump Host mà không cần mở IP Public.
+* Hiểu rõ vai trò của VPC Flow Logs trong giám sát lưu lượng mạng đám mây.

@@ -1,58 +1,29 @@
 ---
-title: "Worklog Tuần 6"
+title: "Tuần 6 - Kiến trúc độ sẵn sàng cao & Tự động mở rộng (ELB & ASG)"
 date: 2024-01-01
-weight: 1
+weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 6:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Nắm vững nguyên lý xây dựng hệ thống chịu lỗi (Fault-tolerant) và độ sẵn sàng cao (High Availability).
+* Cấu hình Application Load Balancer (ALB) phân phối tải traffic người dùng.
+* Thiết lập Auto Scaling Group (ASG) tự động co giãn số lượng máy chủ theo tải CPU thực tế.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --------- | ------------ | --------------- | -------------- |
+| 2   | - Tìm hiểu nguyên lý Elastic Load Balancing: So sánh ALB (Layer 7), NLB (Layer 4), CLB<br>- Phân tích cơ chế Health Check, Target Group, Routing Rules dựa trên URL path / host header | 19/10/2026 | 19/10/2026 | AWS ELB Documentation |
+| 3   | - Tạo Application Load Balancer đặt tại 2 Public Subnet<br>- Tạo Target Group liên kết với 2 EC2 Web instances và kiểm tra tính năng cân bằng tải round-robin | 20/10/2026 | 20/10/2026 | AWS Scaling Workshop |
+| 4   | - Tìm hiểu Auto Scaling Groups (ASG) và Launch Templates<br>- Tạo Launch Template chứa script User Data tự động cài đặt web server khi máy chủ mới khởi động | 21/10/2026 | 21/10/2026 | EC2 Auto Scaling Guide |
+| 5   | - Tạo Auto Scaling Group với quy mô Min=2, Desired=2, Max=5 gắn vào Target Group của ALB<br>- Cấu hình Target Tracking Scaling Policy dựa trên chỉ số Average CPU Utilization (ngưỡng 50%) | 22/10/2026 | 22/10/2026 | AWS Performance Optimization |
+| 6   | - Thực hành kiểm thử tải (Stress test bằng công cụ `stress` trên Linux)<br>- Quan sát ASG tự động launch thêm instance mới khi CPU tăng vọt và tự động terminate khi tải giảm<br>- Viết báo cáo tuần 6 | 23/10/2026 | 23/10/2026 | FCAJ Lab Report Week 6 |
 
 ### Kết quả đạt được tuần 6:
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Hiểu sâu sắc kiến trúc High Availability và Zero Single Point of Failure (SPOF).
+* Cấu hình thành thạo Application Load Balancer với kiểm tra sức khỏe hệ thống liên tục.
+* Thiết lập thành công quy trình tự động mở rộng (Auto Scaling) đối phó linh hoạt với biến động lưu lượng.
+* Tối ưu hóa chi phí vận hành máy chủ nhờ chỉ trả tiền cho số lượng instance thực sự cần thiết.

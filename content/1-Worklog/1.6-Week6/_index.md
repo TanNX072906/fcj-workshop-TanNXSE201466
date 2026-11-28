@@ -1,57 +1,29 @@
 ---
-title: "Week 6 Worklog"
+title: "Week 6 - High Availability & Auto Scaling (ALB & ASG)"
 date: 2024-01-01
-weight: 1
+weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 6 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Understand architectural principles of fault tolerance and high availability on AWS.
+* Configure Application Load Balancer (ALB) with health checks and target group routing.
+* Set up Auto Scaling Groups (ASG) with Dynamic Scaling Policies responding to traffic spikes.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | ---- | ---------- | --------------- | ------------------ |
+| 2   | - Study Elastic Load Balancing: ALB (Layer 7), NLB (Layer 4), and Gateway Load Balancers<br>- Analyze Health Checks, Target Groups, and path-based routing rules | 19/10/2026 | 19/10/2026 | AWS ELB Documentation |
+| 3   | - Provision an internet-facing Application Load Balancer across two Public Subnets<br>- Configure Target Group and verify round-robin traffic distribution across web servers | 20/10/2026 | 20/10/2026 | AWS Scaling Workshop |
+| 4   | - Deep dive into Auto Scaling Groups (ASG) and Launch Templates<br>- Create Launch Template with bootstrap User Data script for automated web server installation | 21/10/2026 | 21/10/2026 | EC2 Auto Scaling Guide |
+| 5   | - Deploy ASG configured with Min=2, Desired=2, Max=5 instances attached to ALB target group<br>- Implement Target Tracking Policy targeting 50% average CPU utilization | 22/10/2026 | 22/10/2026 | AWS Performance Optimization |
+| 6   | - Conduct stress testing using Linux `stress` tool to simulate heavy traffic<br>- Observe ASG scale-out triggers and subsequent scale-in termination after load reduction<br>- Submit Week 6 report | 23/10/2026 | 23/10/2026 | FCAJ Lab Report Week 6 |
 
 ### Week 6 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Achieved deep understanding of High Availability designs without Single Points of Failure.
+* Configured Application Load Balancers with intelligent path-based routing and health checks.
+* Demonstrated automated elasticity and self-healing cloud server infrastructure using ASG.
+* Improved cost efficiency by dynamically right-sizing compute resources in real time.

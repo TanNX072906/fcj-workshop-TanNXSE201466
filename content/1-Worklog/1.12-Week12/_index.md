@@ -1,57 +1,30 @@
 ---
-title: "Week 12 Worklog"
+title: "Week 12 - Workshop Finalization, Internship Report & Presentation"
 date: 2024-01-01
-weight: 2
+weight: 12
 chapter: false
 pre: " <b> 1.12. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 12 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Finalize comprehensive workshop guide, architecture diagrams, and lab instructions on Hugo template.
+* Consolidate key achievements, lessons learned, and competencies acquired during 12-week bootcamp.
+* Perform rigorous cloud resource cleanup to guarantee zero lingering AWS charges.
+* Deliver capstone final presentation before First Cloud AI Journey mentors and peers.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | ---- | ---------- | --------------- | ------------------ |
+| 2   | - Incorporate mentor feedback into workshop lab guides and refine technical instructions<br>- Capture step-by-step validation screenshots and polish architecture diagrams | 30/11/2026 | 30/11/2026 | FCAJ Workshop Materials |
+| 3   | - Finalize Hugo internship report website: Update personal profile, 12-week worklogs, blogs, and events<br>- Verify markdown links and ensure bilingual parity (EN & VI) | 01/12/2026 | 01/12/2026 | Hugo Learn Documentation |
+| 4   | - Execute thorough AWS resource decommissioning: Delete RDS, ALBs, ASG, NAT Gateways, EFS, Bedrock resources, and OpenSearch collections<br>- Verify zero active billable resources via AWS Billing Dashboard | 02/12/2026 | 02/12/2026 | AWS Cleanup Best Practices |
+| 5   | - Design capstone presentation slide deck showcasing internship milestones, problem-solving, and workshop results<br>- Conduct dry-run presentation rehearsal with peers | 03/12/2026 | 03/12/2026 | FCAJ Presentation Guidelines |
+| 6   | - Deliver capstone graduation presentation before AWS technical mentors and peers<br>- Receive evaluation scores, graduation certificate, and provide program feedback | 04/12/2026 | 04/12/2026 | FCAJ Graduation Ceremony |
 
 ### Week 12 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Successfully graduated from the intensive 12-week First Cloud AI Journey internship program.
+* Authored and delivered a publication-ready technical workshop on AWS Cloud & Generative AI.
+* Delivered an impactful capstone presentation before AWS solution architects and mentors.
+* Acquired hands-on industry expertise spanning Cloud Architecture, DevOps, Security, and Generative AI.

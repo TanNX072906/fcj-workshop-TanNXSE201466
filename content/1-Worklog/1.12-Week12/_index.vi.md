@@ -1,58 +1,30 @@
 ---
-title: "Worklog Tuần 12"
+title: "Tuần 12 - Hoàn thiện Workshop, Báo cáo & Thuyết trình tổng kết"
 date: 2024-01-01
-weight: 2
+weight: 12
 chapter: false
-pre: " <b> 1.12 </b> "
+pre: " <b> 1.12. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
 ### Mục tiêu tuần 12:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Hoàn thiện toàn bộ nội dung tài liệu hướng dẫn và mã nguồn của bài Workshop trên Hugo template.
+* Tổng kết toàn bộ thành quả, bài học kinh nghiệm và kỹ năng đạt được trong suốt 12 tuần thực tập.
+* Thực hiện dọn dẹp (Cleanup) tài nguyên AWS để tránh chi phí ngoài ý muốn.
+* Tham gia buổi Final Presentation báo cáo trước hội đồng mentors First Cloud AI Journey.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --------- | ------------ | --------------- | -------------- |
+| 2   | - Tiếp thu ý kiến đóng góp từ mentor để chỉnh sửa và hoàn thiện nội dung các bài Lab Workshop<br>- Chụp ảnh minh họa chi tiết từng bước (Step-by-step screenshots) và cập nhật sơ đồ kiến trúc | 30/11/2026 | 30/11/2026 | FCAJ Workshop Materials |
+| 3   | - Hoàn thiện trang web báo cáo thực tập trên Hugo: Cập nhật thông tin sinh viên, mục tiêu, worklog 12 tuần, blog, sự kiện<br>- Kiểm tra liên kết và định dạng song ngữ (Tiếng Anh & Tiếng Việt) | 01/12/2026 | 01/12/2026 | Hugo Learn Documentation |
+| 4   | - Thực hiện quy trình Cleanup hạ tầng toàn bộ AWS: Xóa các RDS instances, ALB, ASG, NAT Gateway, EFS, Bedrock custom models, OpenSearch Collections<br>- Kiểm tra AWS Cost Explorer và Billing Dashboard | 02/12/2026 | 02/12/2026 | AWS Cleanup Best Practices |
+| 5   | - Thiết kế slide thuyết trình báo cáo thực tập (Slide Deck) tóm tắt các chặng đường, khó khăn đã vượt qua và kết quả workshop đạt được<br>- Luyện tập thuyết trình thử nghiệm cùng nhóm | 03/12/2026 | 03/12/2026 | FCAJ Presentation Guidelines |
+| 6   | - Tham gia buổi Final Presentation báo cáo kết quả thực tập trước các chuyên gia AWS và mentor FCAJ<br>- Lắng nghe đánh giá, nhận chứng nhận hoàn thành và viết cảm nghĩ chia sẻ | 04/12/2026 | 04/12/2026 | FCAJ Graduation Ceremony |
 
 ### Kết quả đạt được tuần 12:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Xuất sắc hoàn thành toàn bộ chương trình thực tập First Cloud AI Journey kéo dài 12 tuần.
+* Xây dựng thành công một bài thực hành Workshop chuyên nghiệp về AWS Cloud & AI sẵn sàng chia sẻ cho cộng đồng.
+* Tự tin thuyết trình và bảo vệ thành công kết quả báo cáo thực tập trước hội đồng chuyên gia.
+* Trang bị nền tảng kiến thức thực chiến vững chắc về Cloud Computing, DevOps, Security và Generative AI.
