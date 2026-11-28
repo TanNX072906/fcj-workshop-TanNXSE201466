@@ -71,7 +71,7 @@ Delivered by a 3-member team under a *Dual-Axis Ownership* model (each member ow
 - **Week 11 (Observability, FinOps & Handover)** — Set up scaling and alerts, audit activity, test load, and finalize the bilingual report and workshop.
 
 ### 6. Budget Estimation
-You can view the live public estimate on the [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=75880d1b64a6228dfacdbb4d2aae89d31dc4f24f).  
+You can view the live public estimate on the [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=b6a208ca352a8b02801e4ce27856c27ab144462f).  
 Or download the [Exported Budget Estimate File (JSON)](/attachments/aws-pricing-calculator-estimate.json).
 
 ### Infrastructure Costs
@@ -86,7 +86,7 @@ Or download the [Exported Budget Estimate File (JSON)](/attachments/aws-pricing-
     - **Amazon Simple Email Service (SES)**: 0.20 USD/month On-Demand (2,000 outbound emails/month) → **0.00 USD/month in Year 1** (3,000 emails/month free).
     - **Amazon Bedrock — Anthropic Claude Haiku 4.5 (`ap-southeast-2` Sydney)**: **2.28 USD/month** (On-Demand Standard, ~1,825 requests/month at 400 avg input tokens & 150 avg output tokens per request).
     - **Amazon Elastic Container Registry (ECR)**: 0.05 USD/month On-Demand (0.5 GB private repository storage, 0 GB data transfer) → **0.00 USD/month** (within 500 MB free tier).
-    - **Public IPv4 Address (Amazon VPC)**: **7.30 USD/month** (2 public IPv4 addresses × 730 hours/month × 0.005 USD/hour).
+    - **Public IPv4 Address (Amazon VPC)**: **10.95 USD/month** (3 public IPv4 addresses × 730 hours/month × 0.005 USD/hour: 2 ALB node IPs across 2 Public Subnets and 1 ECS Fargate Task IP).
     - **Always Free Supporting Services (0.00 USD/month)**: Amazon Cognito (`< 10,000 MAU`), S3 Gateway VPC Endpoint (`projectf-vpce-s3`), Standard SSM Parameter Store, CloudWatch (`< 5 GB` logs w/ 7-day retention & 3 Alarms), Amazon SNS (`< 1,000` email notifications), AWS CloudTrail (1st Management Trail), and AWS IAM OIDC.
 
 - **Total Estimate**:
