@@ -27,7 +27,7 @@ Giải pháp chuẩn hóa quy trình làm việc cho 4 Ban chuyên môn (`HR`, `
 
 ![Project F AWS Cloud Architecture](/images/2-Proposal/project-f-architecture.png)
 
-*(Bản vẽ kiến trúc gốc chuẩn AWS Icons: [project-f-architecture.xml](/attachments/project-f-architecture.xml) | Sản phẩm chạy thực tế: [https://d1tfb39o1ucbfq.cloudfront.net](https://d1tfb39o1ucbfq.cloudfront.net))*
+*(Bản vẽ kiến trúc gốc chuẩn AWS Icons: [project-f-architecture.xml](../../static/attachments/project-f-architecture.xml) | Sản phẩm chạy thực tế: [https://d1tfb39o1ucbfq.cloudfront.net](https://d1tfb39o1ucbfq.cloudfront.net))*
 
 *Dịch vụ AWS sử dụng*  
 - *AWS WAF*: Bảo vệ lớp biên trước CloudFront (Rate-based rule 2,000 req/5 phút/IP + 4 bộ AWS Managed Rule Groups chống SQLi, XSS, Botnet).  
@@ -71,7 +71,7 @@ Dự án được thực hiện bởi nhóm 3 thành viên theo mô hình sở h
 
 ### 6. Ước tính ngân sách
 Có thể xem chi tiết bảng dự toán công khai trên [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=b6a208ca352a8b02801e4ce27856c27ab144462f)  
-Hoặc tải [tệp dữ liệu ước tính ngân sách (JSON)](/attachments/aws-pricing-calculator-estimate.json).
+Hoặc tải [tệp dữ liệu ước tính ngân sách (JSON)](../../static/attachments/aws-pricing-calculator-estimate.json).
 
 *Chi phí hạ tầng (Theo AWS Pricing Calculator tại `ap-southeast-1` & `ap-southeast-2` kèm Khấu trừ AWS Free Tier)*  
 - *AWS Fargate*: **13.27 USD/tháng** (Linux/x86, 1 task cơ sở `0.25 vCPU`, `1 GB RAM`, 730 giờ/tháng, 20 GB ephemeral storage miễn phí).  

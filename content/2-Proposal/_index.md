@@ -27,7 +27,7 @@ The design separates edge delivery through CloudFront and S3, direct file upload
 
 ![Project F AWS Cloud Architecture](/images/2-Proposal/project-f-architecture.png)
 
-*(Official AWS Architecture Diagram XML: [project-f-architecture.xml](/attachments/project-f-architecture.xml) | Live Production URL: [https://d1tfb39o1ucbfq.cloudfront.net](https://d1tfb39o1ucbfq.cloudfront.net))*
+*(Official AWS Architecture Diagram XML: [project-f-architecture.xml](../../static/attachments/project-f-architecture.xml) | Live Production URL: [https://d1tfb39o1ucbfq.cloudfront.net](https://d1tfb39o1ucbfq.cloudfront.net))*
 
 ### AWS Services Used
 - **AWS WAF**: Edge Layer-7 firewall enforcing IP rate limiting (2,000 req/5 min/IP) and 4 AWS Managed Rule Groups against SQLi, XSS, and botnets.
@@ -72,7 +72,7 @@ Delivered by a 3-member team under a *Dual-Axis Ownership* model (each member ow
 
 ### 6. Budget Estimation
 You can view the live public estimate on the [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=b6a208ca352a8b02801e4ce27856c27ab144462f).  
-Or download the [Exported Budget Estimate File (JSON)](/attachments/aws-pricing-calculator-estimate.json).
+Or download the [Exported Budget Estimate File (JSON)](../../static/attachments/aws-pricing-calculator-estimate.json).
 
 ### Infrastructure Costs
 - **AWS Services (`ap-southeast-1` & `ap-southeast-2` Baseline & AWS Free Tier Deductions)**:
