@@ -1,4 +1,4 @@
-{{- $src := strings.TrimSpace .Destination -}}
+{{- $src := replaceRE `^\s+|\s+$` "" .Destination -}}
 {{- if not (or (strings.HasPrefix $src "http://") (strings.HasPrefix $src "https://") (strings.HasPrefix $src "//") (strings.HasPrefix $src "data:")) -}}
   {{- $clean := strings.TrimPrefix "/" $src -}}
   {{- $clean = replaceRE `^(\.\./|\./)*static/` "" $clean -}}
