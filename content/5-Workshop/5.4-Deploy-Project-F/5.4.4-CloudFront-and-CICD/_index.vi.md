@@ -35,7 +35,7 @@ Trong bước cuối cùng của phần triển khai, chúng ta sẽ tạo lớp
      - Bấm **`Add rules`** → bấm **`Next`**.
 6. Đi qua các bước *Set rule priority* và *Configure metrics* với mặc định → bấm **`Create web ACL`**.
 
-![Tạo AWS WAF Web ACL project-f-waf ở phạm vi Global (CloudFront)](/images/5-Workshop/5.4-Deploy-Project-F/15-create-waf-web-acl.png)
+<!-- Screenshot: Tạo AWS WAF Web ACL project-f-waf ở phạm vi Global (CloudFront) (/images/5-Workshop/5.4-Deploy-Project-F/15-create-waf-web-acl.png) -->
 *(Hình 5.4.15: Khởi tạo `project-f-waf` ở scope `Global (CloudFront)` với Rate Limit 2,000 req/5m và 4 bộ AWS Managed Rule Groups)*
 
 ---
@@ -65,7 +65,7 @@ function handler(event) {
 ```
 4. Bấm nút **`Save changes`**, sau đó chuyển sang tab **`Publish`** (nằm ngay cạnh tab *Build*) và bấm nút **`Publish function`**.
 
-![Tạo và Publish CloudFront Function project-f-spa-rewrite](/images/5-Workshop/5.4-Deploy-Project-F/16-cloudfront-function-spa-rewrite.png)
+<!-- Screenshot: Tạo và Publish CloudFront Function project-f-spa-rewrite (/images/5-Workshop/5.4-Deploy-Project-F/16-cloudfront-function-spa-rewrite.png) -->
 *(Hình 5.4.16: Dán mã nguồn `project-f-spa-rewrite` vào tab `Build`, bấm `Save changes` rồi chuyển sang tab `Publish` bấm `Publish function`)*
 
 ---
@@ -91,7 +91,7 @@ function handler(event) {
    - **Description**: Điền `Project F CloudFront Distribution`
 6. Bấm nút **`Create distribution`**.
 
-![Tạo CloudFront Distribution với S3 OAC, gắn project-f-spa-rewrite và project-f-waf](/images/5-Workshop/5.4-Deploy-Project-F/17-create-cloudfront-distribution.png)
+<!-- Screenshot: Tạo CloudFront Distribution với S3 OAC, gắn project-f-spa-rewrite và project-f-waf (/images/5-Workshop/5.4-Deploy-Project-F/17-create-cloudfront-distribution.png) -->
 *(Hình 5.4.17: Khởi tạo CloudFront Distribution kết nối bucket S3 Frontend qua OAC, gắn hàm `project-f-spa-rewrite` và `project-f-waf`)*
 
 ### 3.2. Cập nhật Bucket Policy cho S3 Frontend (`project-f-fcode-web-<ten-ban>`)
@@ -99,7 +99,7 @@ function handler(event) {
 1. Ngay sau khi bấm `Create distribution`, một thanh thông báo màu xanh hiện ra ở đầu trang với nút **`Copy policy`** *(The S3 bucket policy needs to be updated)*. Bạn bấm nút **`Copy policy`**.
 2. Mở dịch vụ **Amazon S3** → bấm vào bucket giao diện **`project-f-fcode-web-<ten-ban>`** → chọn tab **`Permissions`** → tại mục **Bucket policy** bấm **`Edit`** → dán đoạn JSON vừa copy vào và bấm **`Save changes`**.
 
-![Dán Bucket Policy cho phép CloudFront OAC đọc riêng tư từ bucket S3 Frontend](/images/5-Workshop/5.4-Deploy-Project-F/18-s3-frontend-oac-bucket-policy.png)
+<!-- Screenshot: Dán Bucket Policy cho phép CloudFront OAC đọc riêng tư từ bucket S3 Frontend (/images/5-Workshop/5.4-Deploy-Project-F/18-s3-frontend-oac-bucket-policy.png) -->
 *(Hình 5.4.18: Copy policy OAC từ CloudFront và dán vào `Permissions → Bucket policy` của bucket `project-f-fcode-web-<ten-ban>`)*
 
 ### 3.3. Thêm Origin thứ hai (`project-f-alb`) và Behavior `/api/*`
@@ -120,7 +120,7 @@ function handler(event) {
 3. Bấm nút **`Create behavior`**.
 4. Quay lại tab **`General`** của CloudFront Distribution, bạn copy lại **`Distribution ID`** (ví dụ: `E2LJYITZ24MT4R`) và **`Distribution domain name`** (ví dụ: `https://d1tfb39o1ucbfq.cloudfront.net`).
 
-![Tạo Behavior /api/* chuyển tiếp tới ALB Origin với CachingDisabled và AllViewerExceptHostHeader](/images/5-Workshop/5.4-Deploy-Project-F/19-cloudfront-api-behavior.png)
+<!-- Screenshot: Tạo Behavior /api/* chuyển tiếp tới ALB Origin với CachingDisabled và AllViewerExceptHostHeader (/images/5-Workshop/5.4-Deploy-Project-F/19-cloudfront-api-behavior.png) -->
 *(Hình 5.4.19: Cấu hình Behavior `/api/*` trỏ về `project-f-alb-origin` với `CachingDisabled` và `AllViewerExceptHostHeader`)*
 
 ---
@@ -144,7 +144,7 @@ Bây giờ toàn bộ hạ tầng AWS đã sẵn sàng! Bạn mở trang GitHub 
    - Bấm nút **`Run workflow`** ở góc phải → giữ tích chọn cả 2 ô **`Deploy Frontend to S3 & CloudFront`** và **`Build & Deploy Backend to ECR & ECS Fargate`** → bấm nút màu xanh **`Run workflow`**.
 3. Sau khoảng 3–5 phút, cả 2 job **`Deploy Frontend (S3 + CloudFront)`** và **`Deploy Backend (ECR + ECS Fargate)`** sẽ hiện dấu tích xanh lá hoàn tất!
 
-![Kích hoạt Run workflow trên tab Actions của bản Fork GitHub](/images/5-Workshop/5.4-Deploy-Project-F/20-github-actions-run-workflow-success.png)
+<!-- Screenshot: Kích hoạt Run workflow trên tab Actions của bản Fork GitHub (/images/5-Workshop/5.4-Deploy-Project-F/20-github-actions-run-workflow-success.png) -->
 *(Hình 5.4.20: Mở tab `Actions` trên bản Fork GitHub, bấm `Run workflow` và theo dõi cả 2 job Frontend & Backend deploy thành công)*
 
 [File workflow deploy.yaml](https://github.com/kazetani-SE/Project-F/blob/main/.github/workflows/deploy.yaml) · [Tài liệu AWS về CloudFront OAC](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html)
