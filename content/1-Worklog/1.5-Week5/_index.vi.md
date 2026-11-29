@@ -14,15 +14,13 @@ pre: " <b> 1.5. </b> "
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --------- | ------------ | --------------- | -------------- |
-| 2   | - Nghiên cứu kiến trúc Amazon RDS: DB Subnet Groups, Parameter Groups, Option Groups<br>- Phân tích cơ chế sao lưu tự động (Automated Backups) và DB Snapshots | 12/10/2026 | 12/10/2026 | Amazon RDS Documentation |
-| 3   | - Tạo DB Subnet Group bao gồm 2 Private Subnets ở 2 AZs khác nhau<br>- Khởi tạo RDS MySQL Multi-AZ instance; cấu hình Security Group chỉ cho phép kết nối từ EC2 Web Tier | 13/10/2026 | 13/10/2026 | AWS RDS Lab Guide |
-| 4   | - Thực hành kiểm thử cơ chế tự động Failover của RDS Multi-AZ khi instance chính gặp sự cố<br>- Tìm hiểu và tạo Read Replica để giảm tải các truy vấn đọc dữ liệu | 14/10/2026 | 14/10/2026 | RDS High Availability Guide |
-| 5   | - Tìm hiểu kiến trúc DynamoDB: Tables, Items, Attributes, Partition Key (PK) & Sort Key (SK)<br>- Thực hành tạo bảng DynamoDB lưu trữ danh mục sản phẩm, cấu hình Global Secondary Index (GSI) | 15/10/2026 | 15/10/2026 | DynamoDB Developer Guide |
-| 6   | - Viết script Python (sử dụng thư viện Boto3) thực hiện CRUD (Create, Read, Update, Delete) trên DynamoDB<br>- Review tiến độ tuần 5 cùng mentor | 16/10/2026 | 16/10/2026 | Boto3 DynamoDB Documentation |
+| 2   | - Nghiên cứu kiến trúc Amazon RDS: DB Subnet Groups<br> - Phân tích cơ chế sao lưu tự động (Automated Backups) và DB Snapshots | 12/10/2026 | 12/10/2026 | [000005 - Amazon Relational Database Service (Amazon RDS)](https://000005.awsfcaj.com) |
+| 3   | - Tạo DB Subnet Group bao gồm 2 Private Subnets ở 2 AZs khác nhau<br>- Khởi tạo RDS MySQL Single để thử nghiệm; cấu hình Security Group chỉ cho phép kết nối từ EC2 | 13/10/2026 | 13/10/2026 | [000005](https://000005.awsfcaj.com) |
+| 4   | - Thử nghiệm các cơ chế kết nối tới database<br> + Kết nối thông qua EC2 service nội bộ của AWS<br> + Mở Public acces cho DB, cho phép public access từ sg | 14/10/2026 | 14/10/2026 | [000005](https://000005.awsfcaj.com) |
+| 5   | - Chạy database mới dùng PostgreSQL và clean up các resouce liên quan tới lab | 15/10/2026 | 15/10/2026 | [000005](https://000005.awsfcaj.com) |
+| 6   | - Làm Specification cho dự án, làm script khởi tạo database,| 16/10/2026 | 21/10/2026 |  |
 
 ### Kết quả đạt được tuần 5:
 
 * Thiết lập thành công cơ sở dữ liệu quan hệ RDS chuẩn bảo mật đặt trong Private Subnet.
-* Trải nghiệm và kiểm chứng cơ chế phục hồi thảm họa tự động (Auto-failover) của RDS Multi-AZ.
-* Nắm vững nguyên lý NoSQL DynamoDB và xây dựng bảng dữ liệu tối ưu hóa chi phí với On-Demand Capacity.
-* Viết thành công script Python Boto3 tương tác dữ liệu đám mây mượt mà.
+* Biết được cách truy cập vào RDS và nhận biết rõ nguy cơ từ việc thiết lập SG không chuẩn

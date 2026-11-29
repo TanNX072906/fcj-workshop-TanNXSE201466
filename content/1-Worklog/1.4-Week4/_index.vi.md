@@ -17,7 +17,7 @@ pre: " <b> 1.4. </b> "
 | 2   | - Tìm hiểu các tầng lưu trữ Amazon S3 Storage Classes (Standard, Intelligent-Tiering, Glacier, Deep Archive) | 05/10/2026 | 05/10/2026 | [000057 - Static Website Hosting with Amazon S3](https://000057.awsfcaj.com) |
 | 3   | - Thực hành tạo S3 Bucket, cấu hình Versioning và S3 Lifecycle Policy tự động chuyển tier sau 30 ngày | 06/10/2026 | 06/10/2026 | [000057](https://000057.awsfcaj.com) |
 | 4   | - Cấu hình Amazon S3 Static Website Hosting để deploy trang web tĩnh cá nhân<br>- Cấu hình S3 Bucket Policy cho phép public read access an toàn | 07/10/2026 | 07/10/2026 | [000057](https://000057.awsfcaj.com) |
-| 5   | họp nhóm chốt idea, tech stack, service sau 3 tuần học tập, trải nghiệm các dịch vụ của AWS |  |
+| 5   | họp nhóm chốt idea, tech stack, service sau 4 tuần học tập, trải nghiệm các dịch vụ của AWS |  |
 | 6   | Tìm hiểu về Presigned URLs S3 | 09/10/2026 | 09/10/2026 | - https://www.youtube.com/watch?v=V2arOZ72d6M<br> - Gemini chatbot |
 
 ### Kết quả đạt được tuần 4:

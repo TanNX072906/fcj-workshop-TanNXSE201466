@@ -1,126 +1,65 @@
 ---
-title: "Event 2"
-date: 2024-01-01
-weight: 1
+title: "Event 2 - AWS Cloud Day and AI"
+date: 2026-11-28
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+# Event Summary: AWS Cloud Day and AI
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+### 1. General Information
 
-### Event Objectives
+> 📌 **Event Link:** [AWS Cloud Day and AI](https://apj.awsevents.com/sites/aws-cloud-day-hanoi-watch-party-attendee?fbclid=IwY2xjawUgRspwZG9mBWV4dG4DYWVtAjEwAGJyaWQRMUt1MUFxcmx6cXNOUHBGd0hzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEedmVYdvMJNehvIQH3b6k1LV6y4UXIOKYAn5tOVINq-l9Vai7Kzp94tK-VdYk_aem_zbS9DcNowWQZlB42xmk5Xw)  
+> 📅 **Date:** Tuesday, September 29, 2026  
+> 📍 **Location:** AWS Vietnam Office — 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+> 🙋 **Role:** Attendee  
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+### Event Overview
 
-### Speakers
+AWS Cloud Day and AI connected Amazon's global architectural design mindset with real-world operational challenges faced by leading technology and financial enterprises in Vietnam. Across 1 special Keynote and 39 deep-dive sessions, the event focused on answering one central question: How do we build AI systems that are reliable, cost-controlled, and production-ready?
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+---
+![Event Venue Photo](../../../static/images/4-EventParticipation/event2/IMG_20260929_090444.jpg)
 
-### Key Highlights
+## 2. Featured Speakers
 
-#### Identifying the drawbacks of legacy application architecture
+| Speaker Group | Notable Representatives | Key Highlights |
+| :--- | :--- | :--- |
+| **Amazon (Keynote)** | **Dr. Werner Vogels** – CTO & VP, Amazon | Fault-tolerant system design mindset and the *Renaissance Developer* archetype. |
+| **AWS Experts** | Solutions Architects, Specialist SAs & Professional Services | Agentic AI architecture, Bedrock AgentCore, IAM/STS security, and cost optimization. |
+| **Pioneering Enterprises** | **VPBank, TCBS, VIB, Techcom Life, TechX, Katalon, GoTymeX...** | Real-world case studies: 600 TB Lakehouse, AI-DLC, GitOps, and incident operations. |
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+---
 
-#### Transitioning to modern application architecture – Microservices
+## 3. Three Strategic Pillars (Core Takeaways)
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+### Pillar 1: Systems Thinking & Resilient Architecture
+The opening message from **Dr. Werner Vogels** emphasized designing systems grounded in operational reality rather than chasing trends:
+- **Choose technology based on access patterns:** No single database solves every problem. Selecting a data store must be driven by *access patterns*, consistency requirements, and scale.
+- **Measure with Tail Latency (P99.9):** Averages often hide poor user experiences. Systems must isolate failure domains and validate real-world resilience through **GameDay** exercises.
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+### Pillar 2: Modernizing Data Platforms for the AI Era
+Clean, well-governed data is a mandatory foundation before deploying AI Agents:
+- **Large-scale consolidation (VPBank):** Migrated over **600 TB** of data to **Amazon Redshift** combined with a Lakehouse architecture, enabling cross-departmental data sharing while maintaining strong performance and *governance*.
+- **Standardizing input data:** Leveraged **Amazon S3**, **Apache Iceberg**, and an open catalog to guarantee data freshness, *lineage*, and access control.
 
-#### Domain-Driven Design (DDD)
+### Pillar 3: Agentic AI, Controlled Operations & the Engineer's Role
+Bringing AI into production requires balancing automation, security, and human accountability:
+- **AI-native SDLC (TCBS & Katalon):** Applied **Kiro** and the **AI-DLC** workflow across the development lifecycle to shorten development time by **26%**, paired with independent quality verification.
+- **Agent Architecture & Orchestration:** Combined **Strands / LangGraph**, **Bedrock AgentCore**, and the **MCP** protocol to manage state, memory, and tool invocations—always weighing the trade-off between complexity and latency.
+- **Security, GitOps & Cost Control:** Eliminated static keys using **IAM / STS** (*Least Privilege*), deployed infrastructure via **GitOps (EKS, Argo CD / FluxCD)**, and monitored GenAI systems with cost guardrails (*model routing*, *kill switches*).
+- **Renaissance Developer:** AI helps write code faster, but engineers still hold *ownership*, understand the business problem, and bear ultimate responsibility in production.
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+---
 
-#### Event-Driven Architecture
+## 4. Personal Takeaways
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+1. **Start with the problem, not the technology:** Always thoroughly analyze query patterns, latency requirements (P99), and costs before finalizing a storage service or AI model.
+2. **Aim for Production Readiness:** A project is only truly complete when it has proper Observability (logs/metrics), a fast rollback plan, and incident response playbooks.
+3. **Master AI tools while maintaining control boundaries:** Leverage AI to accelerate coding, but always independently verify logic and security (IAM/Security Groups) and keep human approval in the loop for any impact on live systems.
 
-#### Compute Evolution
+---
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
-
-### Key Takeaways
-
-#### Design Mindset
-
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
-
-#### Technical Architecture
-
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
-
-### Applying to Work
-
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
-
-### Event Experience
-
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
-
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
-
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
-
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
-
-#### Some event photos
-*Add your event photos here*  
-
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+### Event Photos
+![Photo with Attendee Badge](../../../\static\images\4-EventParticipation\event2\IMG_20260929_084659.jpg)

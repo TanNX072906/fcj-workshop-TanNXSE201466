@@ -1,27 +1,25 @@
 ---
-title: "Week 3 - Amazon EC2 and IAM Roles"
+title: "Week 3 - Amazon EC2 and IAM Role"
 date: 2024-01-01
 weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-### Week 3 objectives
+### Week 3 Objectives
 
-> Sample worklog. Dates are planned and actual results are pending.
+- Launch EC2 virtual machines and test connectivity.
+- Attach an IAM role to an application running on EC2 and verify Amazon S3 access permissions.
 
-- Launch an EC2 instance and verify access.
-- Assign an IAM role to an EC2 application and test access to Amazon S3.
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | ---- | ---------- | --------------- | ------------------ |
+| Mon | Learn how to configure EC2 virtual machines and security group requirements | 28/09/2026 |  | [000004 – Introduction to Amazon EC2](https://000004.awsfcaj.com) |
+| Tue | Attend the AWS Cloud Day & AI event | 29/09/2026 | 29/09/2026 |  |
+| Wed | Launch a Linux EC2 instance, check its status, and test connecting via MobaXterm using the server's public IP | 30/09/2026 | 30/09/2026 | [000004](https://000004.awsfcaj.com) |
+| Thu | Launch a Windows EC2 instance, configure the Security Group for RDP, practice operating via Windows RDP, and check server usage costs | 01/10/2026 | 01/10/2026 | [000004](https://000004.awsfcaj.com) |
+| Fri | - Practice configuring code on each server (Linux, Windows)<br> - Clean up both EC2 instances and associated resources (VPC, SG, etc.) | 02/10/2026 | 02/10/2026 | [000004](https://000004.awsfcaj.com) |
 
-| Day | Planned task | Planned date | Lab |
-| --- | --- | --- | --- |
-| Mon | Review EC2 instance settings, subnet, and security group requirements. | 28/09/2026 | [000004 – Introduction to Amazon EC2](https://000004.awsfcaj.com) |
-| Tue | Launch an EC2 instance and verify its health checks and connectivity. | 29/09/2026 | [000004](https://000004.awsfcaj.com) |
-| Wed | Create an IAM role for EC2 with the S3 permissions required by the lab and attach it to the instance. | 30/09/2026 | [000048 – Application access with an IAM role](https://000048.awsfcaj.com) |
-| Thu | Test S3 access from the instance using the attached role and record which operations succeed or are denied. | 01/10/2026 | [000048](https://000048.awsfcaj.com) |
-| Fri | Record actual results and clean up the resources created for both labs. | 02/10/2026 | [000004](https://000004.awsfcaj.com) · [000048](https://000048.awsfcaj.com) |
+### Actual Results
 
-### Actual results
-
-- **000004** · [Record instance health checks and connectivity results]
-- **000048** · [Record S3 access results and the IAM permissions tested]
+- Gained a solid understanding of how to launch and set up systems using EC2.
+- Gained technical insights through the AWS Cloud Day & AI event.
