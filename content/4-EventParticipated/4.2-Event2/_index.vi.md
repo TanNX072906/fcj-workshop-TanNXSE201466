@@ -66,4 +66,4 @@ Dữ liệu sạch và có quản trị là nền móng bắt buộc trước kh
 ---
 
 ### Một số ảnh khi tham gia sự kiện
-![Anh chụp bản thân cùng thẻ tham dự](../../../\static\images\4-EventParticipation\event2\IMG_20260929_084659.jpg)
+![Anh chụp bản thân cùng thẻ tham dự](../../../static/images/4-EventParticipation/event2/IMG_20260929_084659.jpg)

@@ -81,4 +81,4 @@ Tham gia trọn vẹn sự kiện **Cloud Mastery** là một dấu mốc quan t
 
 ## Một số hình ảnh khi tham gia sự kiện
 
-![Ảnh tham gia sự kiện](../../../static\images\4-EventParticipation\event3\IMG_20261114_122141.jpg)
+![Ảnh tham gia sự kiện](../../../static/images/4-EventParticipation/event3/IMG_20261114_122141.jpg)
