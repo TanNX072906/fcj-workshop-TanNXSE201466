@@ -62,4 +62,4 @@ Bringing AI into production requires balancing automation, security, and human a
 ---
 
 ### Event Photos
-![Photo with Attendee Badge](../../../\static\images\4-EventParticipation\event2\IMG_20260929_084659.jpg)
+![Photo with Attendee Badge](../../../static/images/4-EventParticipation/event2/IMG_20260929_084659.jpg)

@@ -80,4 +80,4 @@ Attending **Cloud Mastery** was a significant milestone in my internship, delive
 
 ## Event Photos
 
-![Event Participation Photo](../../../static\images\4-EventParticipation\event3\IMG_20261114_122141.jpg)
+![Event Participation Photo](../../../static/images/4-EventParticipation/event3/IMG_20261114_122141.jpg)
