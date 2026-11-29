@@ -1,29 +1,27 @@
 ---
-title: "Week 3 - Cloud Networking with Amazon VPC"
+title: "Week 3 - Amazon EC2 and IAM Roles"
 date: 2024-01-01
 weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-### Week 3 Objectives:
+### Week 3 objectives
 
-* Master AWS networking architecture: Amazon Virtual Private Cloud (VPC), Subnets, CIDR notations.
-* Configure Internet Gateway, Route Tables, and NAT Gateway across a Multi-AZ layout.
-* Differentiate and configure Stateful Security Groups vs Stateless Network Access Control Lists (NACLs).
+> Sample worklog. Dates are planned and actual results are pending.
 
-### Tasks to be carried out this week:
-| Day | Task | Start Date | Completion Date | Reference Material |
-| --- | ---- | ---------- | --------------- | ------------------ |
-| 2   | - Study CIDR notation, IPv4 subnetting design for cloud environments<br>- Plan VPC IP scheme (10.0.0.0/16) featuring 2 Public Subnets and 2 Private Subnets across 2 AZs | 28/09/2026 | 28/09/2026 | https://000003.awsfcaj.com |
-| 3   | - Provision custom VPC via AWS Console<br>- Create Internet Gateway (IGW), attach to VPC, configure Public Route Table targeting IGW (0.0.0.0/0) | 29/09/2026 | 29/09/2026 | https://000003.awsfcaj.com |
-| 4   | - Launch a NAT Gateway in the Public Subnet<br>- Configure Private Route Table targeting NAT Gateway allowing private instances safe outbound internet access | 30/09/2026 | 30/09/2026 | VPC Routing Guide |
-| 5   | - Hands-on validation: Deploy a Bastion Host in Public Subnet and internal server in Private Subnet<br>- Configure SSH agent forwarding and verify secure jumpbox access | 01/10/2026 | 01/10/2026 | AWS Security Bastion Patterns |
-| 6   | - Explore VPC Flow Logs and VPC Endpoints (Gateway vs Interface Endpoints)<br>- Document custom VPC topology diagram and present to study group | 02/10/2026 | 02/10/2026 | AWS Well-Architected Framework |
+- Launch an EC2 instance and verify access.
+- Assign an IAM role to an EC2 application and test access to Amazon S3.
 
-### Week 3 Achievements:
+| Day | Planned task | Planned date | Lab |
+| --- | --- | --- | --- |
+| Mon | Review EC2 instance settings, subnet, and security group requirements. | 28/09/2026 | [000004 – Introduction to Amazon EC2](https://000004.awsfcaj.com) |
+| Tue | Launch an EC2 instance and verify its health checks and connectivity. | 29/09/2026 | [000004](https://000004.awsfcaj.com) |
+| Wed | Create an IAM role for EC2 with the S3 permissions required by the lab and attach it to the instance. | 30/09/2026 | [000048 – Application access with an IAM role](https://000048.awsfcaj.com) |
+| Thu | Test S3 access from the instance using the attached role and record which operations succeed or are denied. | 01/10/2026 | [000048](https://000048.awsfcaj.com) |
+| Fri | Record actual results and clean up the resources created for both labs. | 02/10/2026 | [000004](https://000004.awsfcaj.com) · [000048](https://000048.awsfcaj.com) |
 
-* Designed and implemented a compliant Multi-AZ custom VPC following AWS Well-Architected guidelines.
-* Successfully configured traffic routing through Internet Gateways and NAT Gateways.
-* Demonstrated secure private instance administration through Bastion Host jump servers.
-* Understood the operational value of VPC Flow Logs for network traffic auditing.
+### Actual results
+
+- **000004** · [Record instance health checks and connectivity results]
+- **000048** · [Record S3 access results and the IAM permissions tested]

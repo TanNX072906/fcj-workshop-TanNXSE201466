@@ -1,5 +1,5 @@
 ---
-title: "Tuần 5 - Quản trị cơ sở dữ liệu trên AWS (RDS & DynamoDB)"
+title: "Tuần 5 - Quản trị cơ sở dữ liệu trên AWS (RDS with PostgreSQL)"
 date: 2024-01-01
 weight: 5
 chapter: false
@@ -8,9 +8,8 @@ pre: " <b> 1.5. </b> "
 
 ### Mục tiêu tuần 5:
 
-* Hiểu rõ sự khác biệt giữa Relational Database (SQL) và NoSQL Database trên môi trường Cloud.
 * Triển khai cơ sở dữ liệu quan hệ Amazon RDS (PostgreSQL/MySQL) với mô hình High Availability Multi-AZ.
-* Làm quen với cơ sở dữ liệu phi quan hệ tốc độ cao Amazon DynamoDB, thiết kế Primary Key & GSI.
+* Học tập các service cần thiết cho dự án
 
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |

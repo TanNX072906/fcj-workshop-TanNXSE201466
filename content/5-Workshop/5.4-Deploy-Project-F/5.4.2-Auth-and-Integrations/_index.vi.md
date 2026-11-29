@@ -48,9 +48,9 @@ Trước khi khởi chạy container Backend trên ECS Fargate ở mục `5.4.3`
    - **Temporary password**: Chọn **`Set a password`** và điền **`Admin@12345`** → bấm **`Create user`**.
    *(Khi đăng nhập lần đầu trên giao diện Web bằng email này và mật khẩu `Admin@12345`, hệ thống sẽ tự động liên kết `auth_user_id` với vai trò `PRESIDENT` trong `club_members`).*
 
-![Chọn Users và bấm Create user trong Amazon Cognito](../../../../static/images/5-Workshop/5.4-deploy/4.2.3.5-cognito-users.png)
-![Điền thông tin tạo tài khoản Admin trên Amazon Cognito](../../../../static/images/5-Workshop/5.4-deploy/4.2.3.6-cognito-create-user.png)
-![Tài khoản Admin đã được tạo thành công trên Amazon Cognito](../../../../static/images/5-Workshop/5.4-deploy/4.2.3.7-cognito-user-created.png)
+![Chọn Users và bấm Create user trong Amazon Cognito](/images/5-Workshop/5.4-deploy/4.2.3.5-cognito-users.png)
+![Điền thông tin tạo tài khoản Admin trên Amazon Cognito](/images/5-Workshop/5.4-deploy/4.2.3.6-cognito-create-user.png)
+![Tài khoản Admin đã được tạo thành công trên Amazon Cognito](/images/5-Workshop/5.4-deploy/4.2.3.7-cognito-user-created.png)
 *(Hình 5.4.4b: Tạo tài khoản Admin đầu tiên trên `Amazon Cognito → Users → Create user` với `Email verified: Yes` và trạng thái `Enabled`)*
 
 ---
