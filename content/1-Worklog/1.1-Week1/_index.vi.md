@@ -1,6 +1,6 @@
 ---
 title: "Tuần 1 - Khởi động & Nhập môn AWS Cloud"
-date: 2024-01-01
+date: 2026-11-29
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "

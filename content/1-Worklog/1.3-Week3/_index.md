@@ -1,6 +1,6 @@
 ---
 title: "Week 3 - Amazon EC2 and IAM Role"
-date: 2024-01-01
+date: 2026-11-29
 weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "

@@ -73,7 +73,7 @@ Tham gia trọn vẹn sự kiện **Cloud Mastery** là một dấu mốc quan t
 * Biết cách ứng dụng framework **Strands** để kiểm soát vòng lặp Agent và kết hợp **OpenTelemetry / AWS X-Ray / CloudWatch** để theo dõi, gỡ lỗi từng bước gọi tool minh bạch như đang debug một hệ thống API truyền thống.
 
 
-### 4. Kỹ năng mềm và kinh nghiệm thực tế
+### 3. Kỹ năng mềm và kinh nghiệm thực tế
 * **Khả năng tiếp thu và hệ thống hóa chuyên sâu:** Duy trì sự tập trung cao độ trong suốt nhiều phiên trình bày cùng với lượng kiến thức về kỹ thuật khổng lồ giúp mình rèn luyện kỹ năng chắt lọc thông tin cốt lõi hiệu quả hơn.
 * **Tư duy đặt câu hỏi và tiếp cận bài toán thực chiến:** Việc quan sát cách các diễn giả phân tích các tình huống lỗi thực tế ở môi trường production giúp mình mở rộng góc nhìn từ một sinh viên viết code chạy được sang tư duy của một kỹ sư xây dựng hệ thống vận hành bền vững.
 

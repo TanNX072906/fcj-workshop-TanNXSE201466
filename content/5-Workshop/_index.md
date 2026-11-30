@@ -7,7 +7,7 @@ pre: "<b>5. </b>"
 
 # Deploy Project F on AWS
 
-Project F helps the F-Code club manage event seasons, organizers, budgets, and documents. In this workshop, you will deploy the frontend and API under one hostname, connect a private PostgreSQL database, and verify sign-in and direct document upload to Amazon S3.
+Project F helps the F-Code club manage multiple event seasons, assign organizers, track budget estimates, and store documents. In this workshop, you will deploy the frontend and API under one domain, connect to a private PostgreSQL database, and verify sign-in and document uploads through Amazon S3.
 
 ## Contents
 
@@ -18,6 +18,6 @@ Project F helps the F-Code club manage event seasons, organizers, budgets, and d
 5. [Validation and demo]({{< relref "/5-Workshop/5.5-Validation-and-Demo/_index.md" >}})
 6. [Cleanup]({{< relref "/5-Workshop/5.6-Cleanup/_index.md" >}})
 
-Use a separate lab account or dedicated lab resources. The results described here are acceptance criteria. The demo chapter explains how to collect evidence from your deployment.
+Use a dedicated lab account and dedicated lab resources. The results described here are acceptance criteria. The demo chapter explains how to collect evidence from your deployment.
 
 The layout follows the [FCAJ workshop template](https://github.com/thienluhoan/fcj-workshop-template/tree/main/content/5-Workshop).

@@ -1,6 +1,6 @@
 ---
 title: "Tuần 2 - Bảo mật, Định danh & Quản trị tài khoản (IAM & Governance), và hệ thống mạng"
-date: 2024-01-01
+date: 2026-11-29
 weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "

@@ -5,7 +5,7 @@ chapter: false
 pre: "<b>5.6. </b>"
 ---
 
-After you have completed the practice and collected all the photos/videos in chapter `5.5`, perform the **Clean-up** process following the **8 steps in reverse order of dependencies** below on **AWS Management Console**.
+After completing the lab and collecting the screenshots or recordings described in Section `5.5`, use the **AWS Management Console** to remove all lab resources in the **eight steps below, in reverse dependency order**.
 
 > **Why must we delete Steps 1 to 8 in the correct order?**
 > On AWS, network and security resources have strict dependencies (for example, WAF cannot be deleted while CloudFront is attached; Target Group cannot be deleted while ALB is attached; Security Group or VPC cannot be deleted when ECS Fargate, ALB, RDS and VPC Endpoint are still holding the ENI network card). Doing the following in the correct order will help you clear it in one go without any blocking errors!
@@ -14,7 +14,7 @@ After you have completed the practice and collected all the photos/videos in cha
 
 ## Step 1: Disable and delete the CloudFront distribution, CloudFront Function, OAC and AWS WAF (edge layer)
 
-###  1.1. Uninstall WAF, disable (`Disable`) and delete (`Delete`) CloudFront Distribution
+### 1.1. Disassociate WAF, then disable and delete the CloudFront distribution
 1. Open service **`CloudFront`** → in the left menu select **`Distributions`** → click on **ID** of your Distribution.
 
 ![Select CloudFront Distribution in the Distributions list](/images/5-Workshop/5.6-Cleanup/01a-cleanup-cf-select-distribution.png)

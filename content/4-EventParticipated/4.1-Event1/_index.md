@@ -27,8 +27,8 @@ pre: " <b> 4.1. </b> "
 ### Speakers & Partners
 
 - **CMC Global HR Team:** Shared recruitment directions, open job opportunities, and hosted 1-on-1 career fast-track networking sessions at the event.
-- **Gia Hung:** Shared practical perspectives on the current Cloud/AI job market and what employers look for in candidates.
-- **Lu Hoan Thien (AWS Study Group):** Shared the *"Pay It Forward"* community spirit and the 6-month direction of FCAJ Buildrathon 2026.
+- **Gia Hưng:** Shared his perspective on the current job market.
+- **Lữ Hoàn Thiện**
 - **Bui Truong Nhat (Tech Lead, CMC Global):** Shared the technical journey of building **Triage Bot** to assist the Support team, from **Idea to Production**.
 
 ---
@@ -37,21 +37,13 @@ pre: " <b> 4.1. </b> "
 
 #### 1. FCAJ Buildrathon 2026 Kickoff & Networking (09:00 – 09:45)
 - Overview of **FCAJ Buildrathon 2026 Season 01**: participation guidelines, 6-month roadmap, evaluation criteria, and expectations for building practical solutions on AWS.
-- **Ice-breaking session** allowing attendees to network, share their technical backgrounds, and form teams for upcoming challenges.
 
 #### 2. Career Opportunities with CMC Global HR
 - Representatives from **CMC Global's HR team** introduced the company's engineering culture, Cloud/AI projects, and open roles for students, freshers, and junior engineers.
 - **1-on-1 career networking** with CMC Global HR gave attendees direct feedback on resumes, required skills, and fast-track recruitment paths.
 
 #### 3. Technical Deep-Dive by Bui Truong Nhat (Tech Lead, CMC Global) — Triage Bot from Idea to Production
-- **Stage 1 — Idea & Problem Scoping:** Started from the Support team's pain point of manually triaging repetitive tickets. Scoped **Triage Bot** with clear responsibilities: ingesting incoming requests, classifying severity/category, suggesting resolutions from internal docs, and routing to the right owner.
-- **Stage 2 — PoC & Core Technical Architecture:**
-  - **RAG & Knowledge Pipeline:** Normalized historical tickets, runbooks, and FAQs into vector embeddings so the bot retrieves grounded internal context instead of relying on model memory.
-  - **Structured Output & Routing:** Designed strict prompt schemas (JSON) extracting `category`, `severity`, and `confidence_score` for seamless integration with the Support ticketing workflow.
-- **Stage 3 — Production Hardening:**
-  - **Guardrails & Human-in-the-Loop:** Enforced confidence thresholds—when uncertain or handling critical incidents, the bot falls back to human Support engineers with a summarized context to prevent hallucinations.
-  - **Latency, Cost & Security:** Optimized context size and cached frequent queries to lower latency and token costs, while sanitizing sensitive data (PII) before LLM calls.
-  - **Observability & Continuous Evaluation:** Logged interactions, tracked triage accuracy, and collected Support team feedback to iteratively refine prompts and refresh the Knowledge Base.
+- Teams in different countries worked in different time zones. Tickets submitted during working hours in Australia arrived late at night in Vietnam. This led to a clear scope for **Triage Bot**: receive tickets, classify their priority and issue type, suggest a resolution from internal documentation, and route each ticket to the right person.
 
 ---
 

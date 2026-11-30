@@ -16,23 +16,23 @@ Before launching the Backend container on ECS Fargate in section `5.4.3`, we nee
 1. In the **AWS Management Console** search bar (Region **`Asia Pacific (Singapore) ap-southeast-1`**), type **`Cognito`** and open **Amazon Cognito**.
 ![Search Cognito](/images/5-Workshop/5.4-deploy/4.2.1.1-search.png)
 2. At page **User pools**, click the orange button **`Create user pool`**:
-- **Application type**: Select **`Single-page application (SPA)`** (or **`Traditional web application`** without a client secret).
+   - **Application type**: Select **`Single-page application (SPA)`** (or **`Traditional web application`** without a client secret).
    -  **Name your application**: Enter `project-f-web-client`.
    - **Options for sign-in identifiers**: Select **`Email`**.
    -  **Required attributes for sign-up**: Select **`email`**.
-  - Click **`Create user directory`** (or step through the wizard with **No MFA**, **Self-registration: Disabled / Only allow administrators to create users**, and name the User Pool `project-f-user-pool`).
+   - Click **`Create user directory`** (or step through the wizard with **No MFA**, **Self-registration: Disabled / Only allow administrators to create users**, and name the User Pool `project-f-user-pool`).
   ![Create cognito](/images/5-Workshop/5.4-deploy/4.2.1.2-create.png)
   ![Create cognito](/images/5-Workshop/5.4-deploy/4.2.2.1-cognito.png)
   ![Create cognito](/images/5-Workshop/5.4-deploy/4.2.2.2-cognito.png)
    ![Create cognito](/images/5-Workshop/5.4-deploy/4.2.2.3-cognito.png)
 3. After the User Pool is created:
-- On the User Pool **Overview** page, copy the **`User pool ID`** (for example: `ap-southeast-1_xxxxxxxxx`).
-  - In the left navigation menu, select **`App clients`** → click **`project-f-web-client`**:
+   - On the User Pool **Overview** page, copy the **`User pool ID`** (for example: `ap-southeast-1_xxxxxxxxx`).
+   - In the left navigation menu, select **`App clients`** → click **`project-f-web-client`**:
      - Copy **`Client ID`** (for example: `4ro67foj128drth6bnl3tjb8o3`).
      - Check item **Client secret**: Make sure App Client **does not enable Client Secret** (if the quick creation interface automatically generates Client Secret, click **`Create app client`** to create a Public client without checking *Generate a client secret*).
      - At tab **App client information**, click **`Edit`**: In section **Authentication flows**, select all 3 lines:
-      - **`ALLOW_USER_PASSWORD_AUTH`** (`Choice-based sign-in` / password auth)
-      - **`ALLOW_ADMIN_USER_PASSWORD_AUTH`** (`Sign in with server-side administrative credentials`)
+       - **`ALLOW_USER_PASSWORD_AUTH`** (`Choice-based sign-in` / password auth)
+       - **`ALLOW_ADMIN_USER_PASSWORD_AUTH`** (`Sign in with server-side administrative credentials`)
        - **`ALLOW_REFRESH_TOKEN_AUTH`**
      - Press **`Save changes`**.
 
@@ -63,7 +63,7 @@ When Chairman CLB presses the **"Grant account & send email"** button on the Web
 2. In the left navigation menu, select **`Identities`** (under *Configuration*) → click **`Create identity`**.
 3. In section **Identity details**:
    - Select **`Email address`**.
-  - **Email address**: Enter your first email address (used as the sender email `AWS_SES_FROM_EMAIL`, for example: `your-sender-email@gmail.com`).
+   - **Email address**: Enter your first email address (used as the sender email `AWS_SES_FROM_EMAIL`, for example: `your-sender-email@gmail.com`).
    - Press **`Create identity`**.
 4. Open the Gmail mailbox you just imported, click on the confirmation link from Amazon Web Services so that the status on the Console turns green **`Verified`**.
 5. *(If your SES account is in Sandbox mode)*: Click **`Create identity`** again to verify the second email address (used as the email of the member receiving the password during the demo).
@@ -86,8 +86,8 @@ When Chairman CLB presses the **"Grant account & send email"** button on the Web
 1. In the upper right corner of AWS Console, switch Region to **`Asia Pacific (Sydney) ap-southeast-2`**.
 2. Type **`Bedrock`** in the search bar and open **Amazon Bedrock**.
 3. In the left navigation menu, go to **`Cross-region inference` → `Inference profiles`** to verify the Inference Profile IDs:
-  - **Fast tier (`FAST`)**: `apac.anthropic.claude-3-haiku-20240307-v1:0`
-  - **Deep tier (`DEEP`)**: `apac.anthropic.claude-3-5-sonnet-20241022-v2:0`
+   - **Fast tier (`FAST`)**: `apac.anthropic.claude-3-haiku-20240307-v1:0`
+   - **Deep tier (`DEEP`)**: `apac.anthropic.claude-3-5-sonnet-20241022-v2:0`
 4. After checking, you **switch the Region in the upper right corner back to `Asia Pacific (Singapore) ap-southeast-1`** to do the next steps.
 
 ![Check Claude APAC Inference Profile on Amazon Bedrock in Sydney Region](/images/5-Workshop/5.4-deploy/4.2.5.1-bedrock.png)
@@ -106,13 +106,13 @@ To never have to write the Database password into the ECS configuration file, we
    -  **Name**: Enter `/project-f/prod/DB_PASSWORD`
    -  **Tier**: Select **`Standard`** (Free).
    -  **Type**: Select **`SecureString`**.
-  - **KMS key source**: Keep the default **`My current account`** (`alias/aws/ssm`).
+   - **KMS key source**: Keep the default **`My current account`** (`alias/aws/ssm`).
    -  **Value**: Enter the exact Master Password of RDS PostgreSQL that you set in section `5.3.2`.
    - Press **`Create parameter`**.
 3. *(Optional)* If you have a Gemini API spare key for AI, press **`Create parameter`** again:
    - **Name**: `/project-f/prod/GEMINI_API_KEY`
    - **Type**: **`SecureString`**
-  - **Value**: Enter your Gemini API Key (or enter `placeholder-key` if you only use Bedrock/Heuristic) → click **`Create parameter`**.
+   - **Value**: Enter your Gemini API Key (or enter `placeholder-key` if you only use Bedrock/Heuristic) → click **`Create parameter`**.
 
 ![Create SecureString parameter on SSM Parameter Store](/images/5-Workshop/5.4-deploy/4.2.6.1-param.png)
 ![Create SecureString parameter on SSM Parameter Store](/images/5-Workshop/5.4-deploy/4.2.6.2-param.png)
@@ -134,10 +134,10 @@ Containers running on ECS Fargate need 2 IAM Roles with clearly separated tasks:
    -  **Trusted entity type**: Select **`AWS service`**.
    -  **Service or use case**: Select **`Elastic Container Service`** → check **`Elastic Container Service Task`** → press **`Next`**.
 2. At step **Add permissions**:
-  - Search for and check **`AmazonECSTaskExecutionRolePolicy`** → click **`Next`**.
+   - Search for and check **`AmazonECSTaskExecutionRolePolicy`** → click **`Next`**.
 3. Set **Role name** to `ecsTaskExecutionRole` → click **`Create role`**. *(If your account already has a role named `ecsTaskExecutionRole`, simply click into that existing role and proceed to step 4 below)*.
 4. Open the **`ecsTaskExecutionRole`** role, go to the **`Permissions`** tab, and click **`Add permissions` → `Create inline policy`**:
-  - Switch to the **`JSON`** tab and paste the policy below to grant read access to `/project-f/prod/*` SSM parameters (replace `<ACCOUNT_ID>` with your 12-digit AWS Account ID):
+   - Switch to the **`JSON`** tab and paste the policy below to grant read access to `/project-f/prod/*` SSM parameters (replace `<ACCOUNT_ID>` with your 12-digit AWS Account ID):
 
 ```json
 {
@@ -159,7 +159,7 @@ Containers running on ECS Fargate need 2 IAM Roles with clearly separated tasks:
   ]
 }
 ```
-- Click **`Next`** → set **Policy name** to `ProjectF-SSM-ReadSecrets` → click **`Create policy`**.
+   - Click **`Next`** → set **Policy name** to `ProjectF-SSM-ReadSecrets` → click **`Create policy`**.
 
 ###  5.2. Create `project-f-ecs-task-role` for Spring Boot application
 

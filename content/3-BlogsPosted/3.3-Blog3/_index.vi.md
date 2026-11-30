@@ -16,7 +16,7 @@ Bài viết chia sẻ luồng thiết kế đó và những điểm cần chú �
 
 > 📌 **Link bài viết gốc:** [Xem bài đăng trên AWS Study Group VN](https://www.facebook.com/groups/awsstudygroupfcj) *(Lưu ý: Bài viết được đăng tải trong Group cộng đồng nội bộ First Cloud AI Journey)*
 
-![Ảnh chụp màn hình bài viết đã đăng trên Group](../../../static/images/3-blogs/blog3/blog3-post.png)
+![Ảnh chụp màn hình bài viết đã đăng trên Group](/images/3-blogs/blog3/blog3-post.png)
 
 ---
 

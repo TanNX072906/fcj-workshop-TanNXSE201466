@@ -5,40 +5,40 @@ weight: 7
 chapter: false
 pre: " <b> 7. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
->Tại đây bạn có thể tự do đóng góp ý kiến cá nhân về những trải nghiệm khi tham gia chương trình First Cloud AI Journey, giúp team FCAJ cải thiện những vấn đề còn thiếu sót dựa trên các hạng mục sau:
 
 ### Đánh giá chung
 
 **1. Môi trường làm việc**  
-Môi trường làm việc rất thân thiện và cởi mở. Các thành viên trong FCAJ luôn sẵn sàng hỗ trợ khi mình gặp khó khăn, kể cả ngoài giờ làm việc. Không gian làm việc gọn gàng, thoải mái, giúp mình tập trung tốt hơn. Tuy nhiên, mình nghĩ có thể bổ sung thêm một số buổi giao lưu hoặc team bonding để mọi người hiểu nhau hơn.
+Môi trường làm việc chuyên nghiệp, sạch sẽ thoáng mát, cung cấp 1 không gian giúp tập trung cao vào công việc.
 
 **2. Sự hỗ trợ của mentor / team admin**  
-Mentor hướng dẫn rất chi tiết, giải thích rõ ràng khi mình chưa hiểu và luôn khuyến khích mình đặt câu hỏi. Team admin hỗ trợ các thủ tục, tài liệu và tạo điều kiện để mình làm việc thuận lợi. Mình đánh giá cao việc mentor cho phép mình thử và tự xử lý vấn đề thay vì chỉ đưa đáp án.
+Mentor và Team admin có nhiều kinh nghiệm giúp cung cấp những thông tin hữu ích, và sẵn sàng trả lời câu hỏi khi có thắc mắc.
 
 **3. Sự phù hợp giữa công việc và chuyên ngành học**  
-Công việc mình được giao phù hợp với kiến thức mình đã học ở trường, đồng thời mở rộng thêm những mảng mới mà mình chưa từng được tiếp cận. Nhờ vậy, mình vừa củng cố kiến thức nền tảng, vừa học thêm kỹ năng thực tế.
+Hoàn toàn phù hợp giữa thời đại AI bùng nổ này, tiếp thu thêm kiến thức DevOps và Cloud giúp tăng techinal skill cho bản thân khi học về phần mềm.
 
 **4. Cơ hội học hỏi & phát triển kỹ năng**  
-Trong quá trình thực tập, mình học được nhiều kỹ năng mới như sử dụng công cụ quản lý dự án, kỹ năng làm việc nhóm, và cả cách giao tiếp chuyên nghiệp trong môi trường công ty. Mentor cũng chia sẻ nhiều kinh nghiệm thực tế giúp mình định hướng tốt hơn cho sự nghiệp.
+Học hỏi thêm được những kiến thức thực tế thông qua các buổi event, meetup, rèn luyện kĩ năng kỉ luật trong môi trường làm việc.
 
 **5. Văn hóa & tinh thần đồng đội**  
-Văn hóa công ty rất tích cực: mọi người tôn trọng lẫn nhau, làm việc nghiêm túc nhưng vẫn vui vẻ. Khi có dự án gấp, mọi người cùng nhau cố gắng, hỗ trợ không phân biệt vị trí. Điều này giúp mình cảm thấy mình là một phần của tập thể, dù chỉ là thực tập sinh.
+Văn hóa công ty rất tích cực, mọi người chia sẻ với nhau những kiến thực mình đã học để cùng nhau phát triển trong thời đại AI
 
 **6. Chính sách / phúc lợi cho thực tập sinh**  
-Công ty có hỗ trợ phụ cấp thực tập và tạo điều kiện về thời gian linh hoạt khi cần thiết. Ngoài ra, việc được tham gia các buổi đào tạo nội bộ là một điểm cộng lớn.
+Công ty cung cấp chính sách làm việc linh hoạt, không bắt buộc on-board 100%, cung cấp các buổi sự kiện giúp training, chia sẻ và sự kiện chuyên đề của AWS.
 
 
 ### Một số câu hỏi khác
 - Điều bạn **hài lòng nhất** trong thời gian thực tập?  
-- Điều bạn nghĩ công ty **cần cải thiện** cho các thực tập sinh sau?  
-- Nếu giới thiệu cho bạn bè, bạn có **khuyên họ thực tập ở đây không**? Vì sao?  
+Công ty tạo môi trường học tập chia sẻ tích cực, và tạo cơ hội cho sinh viên tham gia các sự kiện lớn để tiếp thu thêm kiến thức đặc biệt là sự kiền AWS CLOUD DAY & AI
+- Điều bạn nghĩ công ty **cần cải thiện** cho các thực tập sinh sau?
+Quy chế duyệt lên văn phòng cần được cải thiện, khi việc đăng kí mà không được duyệt sẽ làm bỏ lỡ những kế hoạch trong tuần của cá nhân, nhóm workshop 
+- Nếu giới thiệu cho bạn bè, bạn có **khuyên họ thực tập ở đây không**? Vì sao?
+Có, FCAJ là 1 cộng đồng tích cực, mọi người cùng nhau chia sẻ, được học tập và được nhận xét từ các mentor có kinh nghiệm trong lĩnh vực giúp cải thiện kỹ năng của bản thân hơn
 
 
 ### Đề xuất & mong muốn
 - Bạn có đề xuất gì để cải thiện trải nghiệm trong kỳ thực tập?  
+Cần cải thiện quy chế đăng kí, duyệt lên văn phòng
 - Bạn có muốn tiếp tục chương trình này trong tương lai?
+có
 - Góp ý khác (tự do chia sẻ):

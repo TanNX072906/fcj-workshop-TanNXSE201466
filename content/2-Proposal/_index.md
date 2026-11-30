@@ -7,7 +7,7 @@ pre: " <b> 2. </b> "
 ---
 
 # Project F — Multi-Season Event, Budget, and AI Platform for Student Clubs
-## A Unified AWS Cloud-Native Solution Combining Serverless Containers, Edge Security, and Generative AI
+## A Unified AWS Cloud-Native Solution Combining Serverless Containers, a Secure CDN, and Generative AI
 
 ### 1. Executive Summary
 **Project F** helps university student clubs and academic organizations with 50–200 members and 10–20 event seasons per year manage the full event lifecycle across leadership terms. It covers member records, budgeting and receipt-backed expense approvals, versioned documents and media, and AI-assisted synthesis of post-mortems, FAQs, and feedback. The platform uses AWS WAF, CloudFront, S3, ECS Fargate, RDS for PostgreSQL, Cognito, SES, and Bedrock.
@@ -31,17 +31,17 @@ The design separates edge delivery through CloudFront and S3, direct file upload
 
 ### AWS Services Used
 - **AWS WAF**: Edge Layer-7 firewall enforcing IP rate limiting (2,000 req/5 min/IP) and 4 AWS Managed Rule Groups against SQLi, XSS, and botnets.
-- **Amazon CloudFront & CloudFront Functions**: Unifies the SPA (`/*`) and REST API (`/api/*`) under a single HTTPS domain with edge SPA route rewriting (`project-f-spa-rewrite`).
+- **Amazon CloudFront & CloudFront Functions**: Unifies the SPA (`/*`) and REST API (`/api/*`) under a single HTTPS domain with edge routing for React Router through `project-f-spa-rewrite`. API responses retain their original JSON `403` and `404` status codes.
 - **Amazon S3**: Two private buckets (`BlockPublicAccess = true`) — `project-f-fcode-web` (SPA static bundle via OAC) and `project-f-fcode` (receipts, documents, and media via Pre-signed URLs with S3 Lifecycle transitions to Standard-IA and Glacier).
 - **Amazon VPC & S3 Gateway Endpoint** — The `10.0.0.0/16` VPC has two public subnets and one private subnet in the documented deployment. The gateway endpoint routes S3 traffic within AWS without a NAT Gateway.
-- **Application Load Balancer (ALB)** — Routes HTTP traffic to the `project-f-backend-ecs` target group on port 8080. The documented health path is `/api/swagger-ui/index.html`. The ALB security group accepts traffic from the CloudFront managed prefix list.
-- **Amazon ECS on AWS Fargate & Application Auto Scaling**: Runs Spring Boot containers (`0.25 vCPU, 1 GB RAM`), automatically bursting from 1 to 2 tasks across 2 AZs when CPU > 70% or Memory > 80%.
-- **Amazon ECR**: Private container registry with a 1-day untagged image Lifecycle Policy.
-- **Amazon RDS for PostgreSQL 18**: Managed database (`db.t4g.micro`, Single-AZ, KMS Encrypted) isolated inside Private Subnets.
-- **Amazon Cognito**: Standards-based OAuth2/JWT user pool for club member authentication and RBAC.
-- **Amazon SES** — Sends account and password-reset emails through `SesV2Client` using the verified sender domain. The SDK flow uses no static SMTP password.
+- **Application Load Balancer (ALB)** — Routes HTTP traffic to the `project-f-backend-ecs` target group on port 8080. The documented health path is `/api/swagger-ui/index.html`. The `project-f-alb` security group accepts traffic only from the CloudFront managed prefix list (`pl-31a34658`).
+- **Amazon ECS on AWS Fargate & Application Auto Scaling**: Runs Spring Boot containers (`0.25 vCPU, 1 GB RAM`), accepts traffic on port `8080` only from the ALB security group, and scales from 1 to 2 tasks across 2 AZs when CPU > 70% or Memory > 80%.
+- **Amazon ECR**: Stores the private `project-f-backend` Docker image, built in multiple stages with `eclipse-temurin:21-jre-alpine`, and uses a lifecycle policy to clean up old builds.
+- **Amazon RDS for PostgreSQL 18**: Managed database (`db.t4g.micro`, encrypted with KMS) in a private subnet. Port `5432` accepts traffic only from the ECS Fargate security group.
+- **Amazon Cognito**: Manages member identity and account provisioning through backend-driven authentication. The backend validates RS256 JWTs using JWKS, and the frontend stores no Cognito keys.
+- **Amazon SES** — Sends account and password-reset emails through `SesV2Client` using the verified production sender domain `@sealfpthackathon.io.vn`. The SDK flow uses no static SMTP password.
 - **Amazon Bedrock** — Fast and deep inference profiles in Sydney support multi-season chat, receipt scanning, survey reports, FAQ suggestions, and incident analysis.
-- **AWS IAM (OIDC), SSM Parameter Store, CloudWatch, SNS, CloudTrail & AWS Budgets**: Keyless CI/CD deployments, `SecureString` secret injection, centralized logs/metrics, automated email alarms, and multi-region security auditing.
+- **AWS IAM (OIDC), SSM Parameter Store, CloudWatch, SNS, CloudTrail & AWS Budgets**: The `ecsTaskExecutionRole` pulls ECR images, injects SSM `SecureString` values, and writes logs. The `project-f-ecs-task-role` calls S3, Cognito, SES, and Bedrock without static credentials. CloudWatch, SNS, CloudTrail, and AWS Budgets cover logs, metrics, alerts, auditing, and cost monitoring.
 
 ### Component Design
 - **Unified Edge & Web Interface**: React 19 + TypeScript + Vite SPA communicating over `/api/v1/*` on the same CloudFront origin, eliminating Mixed Content issues and complex cross-domain cookie/CORS overhead.

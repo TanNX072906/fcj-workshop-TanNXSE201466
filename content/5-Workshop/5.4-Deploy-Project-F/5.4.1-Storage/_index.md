@@ -18,13 +18,13 @@ In this step, we will create two **Amazon S3** buckets in the **Singapore (`ap-s
 1. In the **AWS Management Console** search bar (Region **`Asia Pacific (Singapore) ap-southeast-1`**), type **`S3`** and open **Amazon S3**.
 ![Search S3](/images/5-Workshop/5.4-deploy/4.1.1-s3-search.png)
 2. Click the orange **`Create bucket`** button:
-- **Bucket type**: Select **`General purpose`**.
+   - **Bucket type**: Select **`General purpose`**.
    -  **Bucket name**: Enter the name of your web interface bucket (for example: `project-f-fcode-web-<ten-ban>`).
-  - **Object Ownership**: Keep the default **`ACLs disabled (recommended)`** (*Bucket owner enforced*).
-  - **Block Public Access settings for this bucket**: Keep **`Block all public access`** checked *(do not make the bucket public)*.
-  - **Bucket Versioning**: Select **`Disable`**.
-  - **Default encryption**: Keep the default **`Server-side encryption with Amazon S3 managed keys (SSE-S3)`**.
-  - Scroll to the bottom of the page and click **`Create bucket`**.
+   - **Object Ownership**: Keep the default **`ACLs disabled (recommended)`** (*Bucket owner enforced*).
+   - **Block Public Access settings for this bucket**: Keep **`Block all public access`** checked *(do not make the bucket public)*.
+   - **Bucket Versioning**: Select **`Disable`**.
+   - **Default encryption**: Keep the default **`Server-side encryption with Amazon S3 managed keys (SSE-S3)`**.
+   - Scroll to the bottom of the page and click **`Create bucket`**.
   ![Create bucket](/images/5-Workshop/5.4-deploy/4.1.2-create-bucket.png)
   ![Bucket configuration-1](/images/5-Workshop/5.4-deploy/4.1.2.1-setting-bucket.png)
   ![Bucket configuration-2](/images/5-Workshop/5.4-deploy/4.1.2.2-setting-bucket.png)
@@ -86,14 +86,14 @@ To automatically transfer invoices and documents from old event seasons to the c
 
 1. In the **`project-f-fcode-<ten-ban>`** bucket interface, switch to the **`Management`** tab.
 2. Under **Lifecycle rules**, click **`Create lifecycle rule`**:
-  - **Lifecycle rule name**: Enter `project-f-seasonal-storage-tiering`
-  - **Choose a rule scope**: Select **`Apply to all objects in the bucket`** → check the confirmation box **`I acknowledge that this rule will apply to all objects in the bucket`**.
-  - Under **Lifecycle rule actions**, check both options:
+   - **Lifecycle rule name**: Enter `project-f-seasonal-storage-tiering`
+   - **Choose a rule scope**: Select **`Apply to all objects in the bucket`** → check the confirmation box **`I acknowledge that this rule will apply to all objects in the bucket`**.
+   - Under **Lifecycle rule actions**, check both options:
      - **`Transition current versions of objects between storage classes`**:
-      - Row 1: Select **`Standard-IA`** and enter **`30`** in *Days after object creation*.
-      - Click **`Add transition`** → Row 2: Select **`Glacier Instant Retrieval`** (or *Glacier Flexible Retrieval*) and enter **`90`** in *Days after object creation*.
+       - Row 1: Select **`Standard-IA`** and enter **`30`** in *Days after object creation*.
+       - Click **`Add transition`** → Row 2: Select **`Glacier Instant Retrieval`** (or *Glacier Flexible Retrieval*) and enter **`90`** in *Days after object creation*.
      - **`Delete expired object delete markers or incomplete multipart uploads`**:
-      - Check **`Delete incomplete multipart uploads`** and enter **`7`** days.
+       - Check **`Delete incomplete multipart uploads`** and enter **`7`** days.
 3. Click **`Create rule`** to finish.
 
 ![Create S3 Lifecycle Rule to transition storage class after 30/90 days and delete incomplete multipart uploads after 7 days](/images/5-Workshop/5.4-deploy/4.1.4.1-lifecycle.png)

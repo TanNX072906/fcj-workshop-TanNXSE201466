@@ -115,7 +115,7 @@ Internet -> CloudFront (Prefix List) -> [alb-sg :80] -> [projectf-ecs-sg :8080] 
 2. In section **Basic details**:
    -  **Security group name**: Enter `projectf-ecs-sg`
    -  **Description**: Enter `Allow port 8080 traffic only from ALB security group`
-  - **VPC**: Select **`projectf-vpc`**.
+   - **VPC**: Select **`projectf-vpc`**.
 3. In section **Inbound rules**, click **`Add rule`**:
    -  **Type**: Select **`Custom TCP`**.
    -  **Port range**: Enter `8080`.
@@ -132,7 +132,7 @@ Internet -> CloudFront (Prefix List) -> [alb-sg :80] -> [projectf-ecs-sg :8080] 
 2. In section **Basic details**:
    -  **Security group name**: Enter `rds-sg`
    -  **Description**: Enter `Allow PostgreSQL 5432 from ECS security group`
-  - **VPC**: Select **`projectf-vpc`**.
+   - **VPC**: Select **`projectf-vpc`**.
 3. In section **Inbound rules**, click **`Add rule`**:
    - **Line 1**: **Type** select **`PostgreSQL`** (Port `5432`), **Source** select **`Custom`** → type `projectf-ecs-sg` and select Security Group **`projectf-ecs-sg`** just created in section 3.2.
    - **Line 2 (open temporarily to load SQL from personal computer in section `5.3.2`)**: Click **`Add rule`**, **Type** select **`PostgreSQL`** (Port `5432`), **Source** select **`Anywhere-IPv4`** (`0.0.0.0/0`). *(Immediately after loading the SQL file in section `5.3.2`, we will delete this line to lock the Database).*

@@ -14,5 +14,5 @@ Recounts the step-by-step evolution of a frontend + backend system on AWS: start
 ### [Blog 2 - Hands-On FinOps on AWS: Cutting >60% of ECS Fargate & RDS Infrastructure Costs Without Sacrificing Security](3.2-Blog2/)
 Analyzes common cost traps in a multi-AZ 3-tier AWS architecture (NAT Gateways, over-provisioned 24/7 compute/RDS, orphaned Public IPv4 addresses, and fixed-fee services) and presents 5 practical FinOps strategies: replacing NAT Gateways with a 3-tier Security Group shield + S3 Gateway Endpoint, load-based ECS Auto Scaling (`Min=1`, `Max=2`), RDS Single-AZ with Storage Autoscaling, Public IPv4 auditing, and maximizing AWS Free Tier / Always Free limits.
 
-### [Blog 3 - Session Policies in Amazon EKS Pod Identity](3.3-Blog3/)
+### [Blog 3 - Uploading Files Directly to S3 with Pre-signed URLs: What Does the Backend Still Do?](3.3-Blog3/)
 Introduces the session policies feature in Amazon EKS Pod Identity, which allows narrowing IAM permissions per pod via inline session policies (effective permissions = intersection of the IAM role and session policy). This helps enforce least privilege, avoid over-permissioning when sharing an IAM role across workloads, support same-account and cross-account access, and reduce IAM role management overhead in large clusters.

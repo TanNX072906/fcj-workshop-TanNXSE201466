@@ -14,15 +14,15 @@ With the Database (`5.3.2`), S3 Buckets (`5.4.1`), and Cognito / SES / SSM / IAM
 1. In the **AWS Management Console** search bar (Region **`Asia Pacific (Singapore) ap-southeast-1`**), type **`ECR`** and open **Elastic Container Registry**.
 2. In the left navigation menu, under *Private registry*, select **`Repositories`** → click the orange **`Create repository`** button.
 3. Under **General settings**:
-  - **Repository name**: Enter `project-f-backend`
-  - **Image tag mutability**: Keep the default **`Mutable`**.
-  - **Encryption settings**: Keep the default **`AES-256`**.
+   - **Repository name**: Enter `project-f-backend`
+   - **Image tag mutability**: Keep the default **`Mutable`**.
+   - **Encryption settings**: Keep the default **`AES-256`**.
 4. Click **`Create repository`**.
 5. *(Cost optimization)* Click the newly created **`project-f-backend`** repository → in the left menu select **`Lifecycle Policy`** → click **`Create rule`**:
    - **Rule priority**: `1`
    - **Rule description**: `Remove untagged images after 1 day`
-  - **Image status**: Select **`Untagged`**.
-  - **Match criteria**: Select **`Days since image created`** → enter **`1`** `Days` → click **`Save`**.
+   - **Image status**: Select **`Untagged`**.
+   - **Match criteria**: Select **`Days since image created`** → enter **`1`** `Days` → click **`Save`**.
 6. Return to the **Repositories** list and copy the **`URI`** of `project-f-backend` (in the format `<ACCOUNT_ID>.dkr.ecr.ap-southeast-1.amazonaws.com/project-f-backend`).
 
 ![Create ECR Repository project-f-backend and configure Lifecycle Policy](/images/5-Workshop/5.4-deploy/4.2.8.1-ecr.png)
@@ -41,9 +41,9 @@ So the Fargate container has a log destination from the very first second of sta
 
 1. In the **AWS Console** search bar, type **`CloudWatch`** and open the service.
 2. In the left navigation menu, go to **`Logs` → `Log Management`** → click **`Create log group`**:
-  - **Log group name**: Enter `/ecs/project-f-backend` exactly.
-  - **Retention setting**: Select **`1 week (7 days)`**.
-  - **Log class**: Select **`Standard`**.
+   - **Log group name**: Enter `/ecs/project-f-backend` exactly.
+   - **Retention setting**: Select **`1 week (7 days)`**.
+   - **Log class**: Select **`Standard`**.
 3. Click **`Create`**.
 
 ![Create CloudWatch Log Group /ecs/project-f-backend with 7-day retention](/images/5-Workshop/5.4-deploy/4.2.9.1-cloudwatch.png)
@@ -61,20 +61,20 @@ So the Fargate container has a log destination from the very first second of sta
 2. Click **`Create target group`**.
 3. Under **Specify group details**:
    -  **Choose a target type**: Select **`IP addresses`** *(must select `IP addresses` for ECS Fargate `awsvpc`)*.
-  - **Target group name**: Enter `project-f-backend-ecs`
-  - **Protocol: Port**: Select **`HTTP`** and enter Port **`8080`**.
-  - **IP address type**: Select **`IPv4`**.
-  - **VPC**: Select **`projectf-vpc`** (created in Section `5.3.1`).
-  - **Protocol version**: Keep **`HTTP1`**.
+   - **Target group name**: Enter `project-f-backend-ecs`
+   - **Protocol: Port**: Select **`HTTP`** and enter Port **`8080`**.
+   - **IP address type**: Select **`IPv4`**.
+   - **VPC**: Select **`projectf-vpc`** (created in Section `5.3.1`).
+   - **Protocol version**: Keep **`HTTP1`**.
 4. Under **Health checks**:
    - **Health check protocol**: `HTTP`
-  - **Health check path**: Enter `/api/v3/api-docs` (or `/api/swagger-ui/index.html`).
-  - Expand **Advanced health check settings**:
-    - **Healthy threshold**: Enter `2`
-    - **Unhealthy threshold**: Enter `3`
-    - **Timeout**: Enter `5` seconds
-    - **Interval**: Enter `15` seconds
-    - **Success codes**: Enter `200`
+   - **Health check path**: Enter `/api/v3/api-docs` (or `/api/swagger-ui/index.html`).
+   - Expand **Advanced health check settings**:
+     - **Healthy threshold**: Enter `2`
+     - **Unhealthy threshold**: Enter `3`
+     - **Timeout**: Enter `5` seconds
+     - **Interval**: Enter `15` seconds
+     - **Success codes**: Enter `200`
 5. Click **`Next`** → on the *Register targets* screen, **do not enter any IP addresses** (ECS Fargate will automatically register the container IPs here) → click **`Next`** and **`Create target group`**.
 
 ![Create Target Group project-f-backend-ecs with IP addresses target type and port 8080](/images/5-Workshop/5.4-deploy/4.2.10.1-alb.png)
@@ -87,17 +87,17 @@ So the Fargate container has a log destination from the very first second of sta
 
 1. In the left navigation menu of **EC2** (under *Load Balancing*), select **`Load Balancers`** → click **`Create load balancer`**.
 2. Under the **Application Load Balancer** card, click **`Create`**:
-  - **Load balancer name**: Enter `project-f-alb`
-  - **Scheme**: Select **`Internet-facing`**.
-  - **IP address type**: Select **`IPv4`**.
+   - **Load balancer name**: Enter `project-f-alb`
+   - **Scheme**: Select **`Internet-facing`**.
+   - **IP address type**: Select **`IPv4`**.
 3. Under **Network mapping**:
-  - **VPC**: Select **`projectf-vpc`**.
-  - **Mappings**: Check both AZs (`ap-southeast-1a` and `ap-southeast-1b`) and select the corresponding **Public Subnet** in each AZ (`projectf-subnet-public1-ap-southeast-1a` and `projectf-subnet-public2-ap-southeast-1b`).
+   - **VPC**: Select **`projectf-vpc`**.
+   - **Mappings**: Check both AZs (`ap-southeast-1a` and `ap-southeast-1b`) and select the corresponding **Public Subnet** in each AZ (`projectf-subnet-public1-ap-southeast-1a` and `projectf-subnet-public2-ap-southeast-1b`).
 4. Under **Security groups**:
-  - Remove the `default` group and select **`alb-sg`** (restricted to accept traffic only from the CloudFront Prefix List in Section `5.3.1`).
+   - Remove the `default` group and select **`alb-sg`** (restricted to accept traffic only from the CloudFront Prefix List in Section `5.3.1`).
 5. Under **Listeners and routing**:
    - **Protocol: Port**: `HTTP : 80`
-  - **Default action**: Select *Forward to target groups* → select **`project-f-backend-ecs`**.
+   - **Default action**: Select *Forward to target groups* → select **`project-f-backend-ecs`**.
 6. Scroll to the bottom of the page and click **`Create load balancer`**. Once created, record the **DNS name** of `project-f-alb` (for example: `project-f-alb-xxxx.ap-southeast-1.elb.amazonaws.com`) to attach as an Origin for CloudFront later.
 
 ![Create Application Load Balancer project-f-alb across 2 Public Subnets with alb-sg](/images/5-Workshop/5.4-deploy/4.2.10.5-alb.png)
@@ -116,8 +116,8 @@ So the Fargate container has a log destination from the very first second of sta
 
 1. In the **AWS Console** search bar, type **`ECS`** and open **Elastic Container Service**.
 2. In the left navigation menu, select **`Clusters`** → click the orange **`Create cluster`** button:
-  - **Cluster name**: Enter `project-f-cluster`
-  - **Infrastructure**: Keep **`Fargate only (serverless)`** checked.
+   - **Cluster name**: Enter `project-f-cluster`
+   - **Infrastructure**: Keep **`Fargate only (serverless)`** checked.
 3. Click **`Create`**.
 
 ### 4.2. Register a Task Definition (`project-f-backend-task`)
@@ -208,45 +208,45 @@ So the Fargate container has a log destination from the very first second of sta
 
 1. In the left navigation menu of **ECS**, select **`Clusters`** → click **`project-f-cluster`**.
 2. On the **`Services`** tab, click **`Create`**:
-  - **Service name**: Enter `project-f-backend-service`
-  - **Desired tasks**: Enter `1`.
-  - **Compute options**: Select **`Launch type`** → select **`FARGATE`** (Version `LATEST`).
-  - **Application type**: Select **`Service`**.
-  - **Task definition → Family**: Select **`project-f-backend-task`** (latest revision).
+   - **Service name**: Enter `project-f-backend-service`
+   - **Desired tasks**: Enter `1`.
+   - **Compute options**: Select **`Launch type`** → select **`FARGATE`** (Version `LATEST`).
+   - **Application type**: Select **`Service`**.
+   - **Task definition → Family**: Select **`project-f-backend-task`** (latest revision).
 3. Expand **Deployment configuration**:
-  - Check **`Use deployment circuit breaker`** and also check **`Rollback on failure`**.
+   - Check **`Use deployment circuit breaker`** and also check **`Rollback on failure`**.
 4. Expand **Networking**:
-  - **VPC**: Select **`projectf-vpc`**.
-  - **Subnets**: Select both Public Subnets (`projectf-subnet-public1-ap-southeast-1a` and `projectf-subnet-public2-ap-southeast-1b`).
-  - **Security group**: Remove the `default` group and select **`projectf-ecs-sg`**.
-  - **Public IP**: Must be switched to **`Turned on`** *(so the Fargate task can pull images from ECR and reach Cognito, SES, and Bedrock via the Internet Gateway without needing a NAT Gateway)*.
+   - **VPC**: Select **`projectf-vpc`**.
+   - **Subnets**: Select both Public Subnets (`projectf-subnet-public1-ap-southeast-1a` and `projectf-subnet-public2-ap-southeast-1b`).
+   - **Security group**: Remove the `default` group and select **`projectf-ecs-sg`**.
+   - **Public IP**: Must be switched to **`Turned on`** *(so the Fargate task can pull images from ECR and reach Cognito, SES, and Bedrock via the Internet Gateway without needing a NAT Gateway)*.
 5. Expand **Load balancing**:
-  - **Load balancer type**: Select **`Application Load Balancer`**.
-  - Select **`Use an existing load balancer`** → select **`project-f-alb`**.
-  - Select **`Use an existing listener`** → select **`80:HTTP`**.
-  - Select **`Use an existing target group`** → select **`project-f-backend-ecs`**.
-  - **Health check grace period**: Enter `120` seconds (gives Spring Boot enough time to start up before ALB performs health checks).
+   - **Load balancer type**: Select **`Application Load Balancer`**.
+   - Select **`Use an existing load balancer`** → select **`project-f-alb`**.
+   - Select **`Use an existing listener`** → select **`80:HTTP`**.
+   - Select **`Use an existing target group`** → select **`project-f-backend-ecs`**.
+   - **Health check grace period**: Enter `120` seconds (gives Spring Boot enough time to start up before ALB performs health checks).
 6. Expand **Service auto scaling (optional)**:
-  - Check **`Use service auto scaling`**.
-  - **Minimum number of tasks**: Enter `1`.
-  - **Maximum number of tasks**: Enter `2`.
-  - Click **`Add scaling policy`**:
-    - **Policy type**: Select **`Target tracking`**.
-    - **Policy name**: Enter `project-f-ecs-cpu-target-70`
-    - **ECS service metric**: Select **`ECSServiceAverageCPUUtilization`**.
-    - **Target value**: Enter `70`.
-    - **Scale-out cooldown period**: `60` seconds; **Scale-in cooldown period**: `300` seconds.
+   - Check **`Use service auto scaling`**.
+   - **Minimum number of tasks**: Enter `1`.
+   - **Maximum number of tasks**: Enter `2`.
+   - Click **`Add scaling policy`**:
+     - **Policy type**: Select **`Target tracking`**.
+     - **Policy name**: Enter `project-f-ecs-cpu-target-70`
+     - **ECS service metric**: Select **`ECSServiceAverageCPUUtilization`**.
+     - **Target value**: Enter `70`.
+     - **Scale-out cooldown period**: `60` seconds; **Scale-in cooldown period**: `300` seconds.
 7. Scroll to the bottom of the page and click **`Create`**.
 
-![Provision ECS Fargate Service with ALB and Auto Scaling 1-2 tasks](/images/5-Workshop/5.4-deploy/4.2.12.1-fargate.png)
-![Provision ECS Fargate Service with ALB and Auto Scaling 1-2 tasks](/images/5-Workshop/5.4-deploy/4.2.12.2-fargate.png)
-![Provision ECS Fargate Service with ALB and Auto Scaling 1-2 tasks](/images/5-Workshop/5.4-deploy/4.2.12.3-fargate.png)
-![Provision ECS Fargate Service with ALB and Auto Scaling 1-2 tasks](/images/5-Workshop/5.4-deploy/4.2.12.4-fargate.png)
-![Provision ECS Fargate Service with ALB and Auto Scaling 1-2 tasks](/images/5-Workshop/5.4-deploy/4.2.12.5-fargate.png)
-![Provision ECS Fargate Service with ALB and Auto Scaling 1-2 tasks](/images/5-Workshop/5.4-deploy/4.2.12.6-fargate.jpg)
-![Provision ECS Fargate Service with ALB and Auto Scaling 1-2 tasks](/images/5-Workshop/5.4-deploy/4.2.12.7-fargate.png)
-![Provision ECS Fargate Service with ALB and Auto Scaling 1-2 tasks](/images/5-Workshop/5.4-deploy/4.2.12.8-fargate.jpg)
-![Set the scale-in cooldown to 300 seconds and choose Create Service](/images/5-Workshop/5.4-deploy/4.2.12.9-fargate.png)
+![Open the cluster to create an ECS Fargate service](/images/5-Workshop/5.4-deploy/4.2.12.1-fargate.png)
+![Select the task definition family and enter the service name](/images/5-Workshop/5.4-deploy/4.2.12.2-fargate.png)
+![Select the Fargate launch type under Compute options](/images/5-Workshop/5.4-deploy/4.2.12.3-fargate.png)
+![Set the health check grace period to 120 seconds and enable the deployment circuit breaker](/images/5-Workshop/5.4-deploy/4.2.12.4-fargate.png)
+![Select projectf-vpc, both public subnets, and projectf-ecs-sg, then turn on Public IP](/images/5-Workshop/5.4-deploy/4.2.12.5-fargate.png)
+![Select Application Load Balancer and choose project-f-alb](/images/5-Workshop/5.4-deploy/4.2.12.6-fargate.jpg)
+![Select the project-f-backend-ecs target group and the /api/v3/api-docs health check path](/images/5-Workshop/5.4-deploy/4.2.12.7-fargate.png)
+![Configure target tracking at 70% CPU with a minimum of 1 task and a maximum of 2 tasks](/images/5-Workshop/5.4-deploy/4.2.12.8-fargate.jpg)
+![Review the ECS Fargate service after creation](/images/5-Workshop/5.4-deploy/4.2.12.9-fargate.png)
 *(Figure 5.4.14: Configuring `project-f-backend-service` on 2 Public Subnets with `Public IP = Turned on`, attaching `project-f-ecs-sg`, `project-f-backend-ecs` and Auto Scaling `1–2 tasks`)*
 
 > **Note**: Immediately after creating the Service, if you have not run GitHub Actions yet, the `project-f-backend` ECR repository will still be empty (no `:latest` image yet). Do not worry! In Section **`5.4.4`** next, when we click **`Run workflow`** on the forked GitHub repository, GitHub Actions will automatically build and push the Docker image to ECR and bring `project-f-backend-service` to the **`Running / Healthy`** state!

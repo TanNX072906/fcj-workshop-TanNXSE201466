@@ -10,7 +10,7 @@ pre: " <b> 4.2. </b> "
 
 ### 1. Thông tin chung
 
-> 📌 **Link sự kiện:** [AWS Cloud Day and AI)](https://apj.awsevents.com/sites/aws-cloud-day-hanoi-watch-party-attendee?fbclid=IwY2xjawUgRspwZG9mBWV4dG4DYWVtAjEwAGJyaWQRMUt1MUFxcmx6cXNOUHBGd0hzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEedmVYdvMJNehvIQH3b6k1LV6y4UXIOKYAn5tOVINq-l9Vai7Kzp94tK-VdYk_aem_zbS9DcNowWQZlB42xmk5Xw)  
+> 📌 **Link sự kiện:** [AWS Cloud Day and AI](https://apj.awsevents.com/sites/aws-cloud-day-hanoi-watch-party-attendee?fbclid=IwY2xjawUgRspwZG9mBWV4dG4DYWVtAjEwAGJyaWQRMUt1MUFxcmx6cXNOUHBGd0hzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEedmVYdvMJNehvIQH3b6k1LV6y4UXIOKYAn5tOVINq-l9Vai7Kzp94tK-VdYk_aem_zbS9DcNowWQZlB42xmk5Xw)<br>
 > 📅 **Thời gian:** Thứ ba, ngày 29/09/2026  
 > 📍 **Địa điểm:** Văn phòng AWS Việt Nam — Tầng 26, tòa nhà Bitexco Financial Tower, số 02 đường Hải Triều, phường Sài Gòn, TP. Hồ Chí Minh  
 > 🙋 **Vai trò:** Người tham dự  
@@ -66,4 +66,4 @@ Dữ liệu sạch và có quản trị là nền móng bắt buộc trước kh
 ---
 
 ### Một số ảnh khi tham gia sự kiện
-![Anh chụp bản thân cùng thẻ tham dự](../../../static/images/4-EventParticipation/event2/IMG_20260929_084659.jpg)
+![Ảnh chụp bản thân cùng thẻ tham dự](../../../static/images/4-EventParticipation/event2/IMG_20260929_084659.jpg)

@@ -22,7 +22,7 @@ After we have the `projectf-vpc` and `rds-sg` networks in section `5.3.1`, we wi
 3. In section **Subnet group details** and **Add subnets**:
    -  **Name**: Enter `projectf-rds-subnet-group`
    -  **Description**: Enter `Subnet group for Project F RDS PostgreSQL`
-  - **VPC**: Select **`projectf-vpc`**.
+   - **VPC**: Select **`projectf-vpc`**.
    -  **Availability Zones**: Select both **`ap-southeast-1a`** and **`ap-southeast-1b`**.
    -  **Subnets**: Select 2 Private Subnets (`projectf-subnet-private1-ap-southeast-1a` — `10.0.128.0/20` and `projectf-subnet-private2-ap-southeast-1b` — `10.0.144.0/20`).
    - Press the **`Create`** button.

@@ -14,5 +14,5 @@ Chia sẻ quá trình từng bước đưa hệ thống gồm Frontend và Backe
 ### [Blog 2 - Thực chiến FinOps trên AWS: Cắt giảm >60% chi phí hạ tầng ECS Fargate & RDS mà không đánh đổi bảo mật](3.2-Blog2/)
 Phân tích các bẫy chi phí phổ biến trong kiến trúc 3 tầng đa AZ trên AWS (NAT Gateway, chạy dư thừa Compute/RDS 24/7, Public IPv4 thừa và các dịch vụ tính phí cố định) và trình bày 5 chiến lược tối ưu FinOps: thay NAT Gateway bằng Security Groups 3 lớp + S3 Gateway Endpoint, co giãn ECS theo tải (`Min=1`, `Max=2`), tối ưu RDS Single-AZ với Storage Autoscaling, kiểm toán Public IPv4 và tận dụng hạn mức miễn phí của AWS.
 
-### [Blog 3 - Session Policies trong Amazon EKS Pod Identity](3.3-Blog3/)
+### [Blog 3 - Upload file thẳng lên S3 bằng Pre-signed URL: Backend còn phải làm gì?](3.3-Blog3/)
 Giới thiệu tính năng session policies trong Amazon EKS Pod Identity, cho phép thu hẹp quyền IAM linh hoạt cho từng pod thông qua inline session policy (quyền hiệu quả = giao giữa IAM role và session policy). Giải pháp này giúp áp dụng nguyên tắc least privilege, tránh cấp dư quyền khi dùng chung IAM role, hỗ trợ cả same-account lẫn cross-account và giảm số lượng IAM role cần quản lý trong cluster lớn.

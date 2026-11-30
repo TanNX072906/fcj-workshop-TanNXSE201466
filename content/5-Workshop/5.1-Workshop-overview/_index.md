@@ -25,6 +25,6 @@ The figures below come from the team's AWS Pricing Calculator export, in USD per
 | S3, data transfer, CloudFront, SES, Bedrock, and ECR | 3.76 |
 | **Export total** | **77.74** |
 
-Update the address count, Fargate hours, LCU usage, RDS storage, and token volume for your lab. Check credits and allowances in Billing.
+Update the public IPv4 address count, Fargate hours, LCU usage, RDS storage, and token volume for your lab account. Check credits and quotas in Billing.
 
 [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=b6a208ca352a8b02801e4ce27856c27ab144462f)

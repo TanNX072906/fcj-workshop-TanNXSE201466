@@ -1,6 +1,6 @@
 ---
 title: "Week 5 - Database Administration on AWS (RDS with PostgreSQL)"
-date: 2024-01-01
+date: 2026-11-29
 weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "

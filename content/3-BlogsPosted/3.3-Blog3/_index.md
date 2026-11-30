@@ -17,7 +17,7 @@ This article explains that design and the considerations involved in using **S3 
 
 > 📌 **Original post link:** [View the post on AWS Study Group VN](https://www.facebook.com/groups/awsstudygroupfcj) *(Note: The article is published in the internal First Cloud AI Journey community group)*
 
-![Screenshot of the post published in the Group](../images/3-blogs/blog3/blog3-post.png)
+![Screenshot of the post published in the Group](/images/3-blogs/blog3/blog3-post.png)
 
 ---
 

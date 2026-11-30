@@ -169,7 +169,7 @@ To complete the lab, on your computer you only need to prepare:
 | Tools | Required? | Intended use in Workshop | Official download link |
 |---|---|---|---|
 | **PostgreSQL Client (`DBeaver` or `pgAdmin 4`)** | **Required** | Connect to Amazon RDS PostgreSQL (in chapter `5.3.2`) to run the SQL file to initialize the schema and sample data (seed) in the `./database/*` folder. | [dbeaver.io/download](https://dbeaver.io/download/) / [pgadmin.org](https://www.pgadmin.org/download/) |
-| **Git, Docker, Java 21, Node.js** | *Optional (Optional)* | Just install it if you want to test or edit the source code under your `localhost` machine. | [git-scm.com](https://git-scm.com/downloads) · [adoptium.net](https://adoptium.net/temurin/releases/?version=21) · [nodejs.org](https://nodejs.org/en/download) |
+| **Git, Docker, Java 21, Node.js** | *Optional* | Install these only if you want to test or edit the source code locally. | [git-scm.com](https://git-scm.com/downloads) · [adoptium.net](https://adoptium.net/temurin/releases/?version=21) · [nodejs.org](https://nodejs.org/en/download) |
 
 ###  3.2. Fork the Project F source code repository to your GitHub account
 
@@ -181,7 +181,7 @@ Because you are not on the list of contributors to the original `kazetani-SE/Pro
 
 2. At screen **Create a new fork**, keep the repository name `Project-F` and press the blue button **`Create fork`** in the lower right corner.
 
-![Click Create fork to create a copy of your personal GitHub account](/images/5-Workshop/5.2-Prerequiste/07-github-create-fork.png)
+![Click Create fork to create a copy in your personal GitHub account](/images/5-Workshop/5.2-Prerequiste/07-github-create-fork.png)
 
 3. After GitHub has created the Fork at address `https://github.com/<github-username-cua-ban>/Project-F`, click on the **`Actions`** tab on the menu bar.
 
@@ -203,7 +203,7 @@ Because you are not on the list of contributors to the original `kazetani-SE/Pro
    - **Key**: `Project`
    - **Value**: `ProjectF-Workshop`
    *(Thanks to this tag, at the end of the lab we can filter and delete resources in just a few minutes).*
-2. **Test data**: Prepare a small PDF file (under 5MB) and 2 personal email addresses so that we can later try the feature of uploading invoices to S3 and sending account-level emails via SES.
+2. **Test data**: Prepare one small PDF (under 5 MB) and two personal email addresses to test uploading receipts to S3 and sending account provisioning emails through SES.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Nhật ký công việc"
-date: 2026-09-16
+date: 2026-11-29
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
@@ -14,15 +14,15 @@ Chương trình thực tập kéo dài trong khoảng 3 tháng bao gồm các ch
 
 **Tuần 1:** [Tuần 1 - Khởi động & Nhập môn AWS Cloud](1.1-week1/)
 
-**Tuần 2:** [Tuần 2 - Bảo mật, Định danh & Quản trị tài khoản (IAM & Governance)](1.2-week2/)
+**Tuần 2:** [Tuần 2 - Bảo mật, Định danh & Quản trị tài khoản (IAM & Governance), và hệ thống mạng](1.2-week2/)
 
-**Tuần 3:** [Tuần 3 - Thiết kế mạng đám mây với Amazon VPC](1.3-week3/)
+**Tuần 3:** [Tuần 3 - Amazon EC2 và IAM role](1.3-week3/)
 
-**Tuần 4:** [Tuần 4 - Giải pháp lưu trữ dữ liệu (Amazon S3, EBS, EFS)](1.4-week4/)
+**Tuần 4:** [Tuần 4 - Giải pháp lưu trữ dữ liệu (Amazon S3)](1.4-week4/)
 
-**Tuần 5:** [Tuần 5 - Quản trị cơ sở dữ liệu trên AWS (RDS & DynamoDB)](1.5-week5/)
+**Tuần 5:** [Tuần 5 - Quản trị cơ sở dữ liệu trên AWS (RDS with PostgreSQL)](1.5-week5/)
 
-**Tuần 6:** [Tuần 6 - Kiến trúc độ sẵn sàng cao & Tự động mở rộng (ELB & ASG)](1.6-week6/)
+**Tuần 6:** [Tuần 6 - Dịch vụ xác thực người dùng (Cognito) ](1.6-week6/)
 
 **Tuần 7:** [Tuần 7 - Điện toán không máy chủ & Kiến trúc hướng sự kiện (Serverless)](1.7-week7/)
 
