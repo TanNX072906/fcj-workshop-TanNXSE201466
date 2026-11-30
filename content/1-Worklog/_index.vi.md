@@ -24,15 +24,15 @@ Chương trình thực tập kéo dài trong khoảng 3 tháng bao gồm các ch
 
 **Tuần 6:** [Tuần 6 - Dịch vụ xác thực người dùng (Cognito) ](1.6-week6/)
 
-**Tuần 7:** [Tuần 7 - Điện toán không máy chủ & Kiến trúc hướng sự kiện (Serverless)](1.7-week7/)
+**Tuần 7:** [Tuần 7 - Tập trung vào dự án ProjectF](1.7-week7/)
 
-**Tuần 8:** [Tuần 8 - Đóng gói ứng dụng với Containers (Docker & Amazon ECS)](1.8-week8/)
+**Tuần 8:** [Tuần 8 - Triển khai S3 Presigned URLs và chốt Giao diện cho dự án ProjectF](1.8-week8/)
 
-**Tuần 9:** [Tuần 9 - Tự động hóa hạ tầng (IaC) & Quy trình CI/CD](1.9-week9/)
+**Tuần 9:** [Tuần 9 - TServerless container với dịch vụ ECS, ECR](1.9-week9/)
 
-**Tuần 10:** [Tuần 10 - Khám phá Generative AI với Amazon Bedrock](1.10-week10/)
+**Tuần 10:** [Tuần 10 - Triển khai SES bằng domain](1.10-week10/)
 
-**Tuần 11:** [Tuần 11 - Xây dựng ứng dụng GenAI & Kiến trúc RAG (Retrieval-Augmented Generation)](1.11-week11/)
+**Tuần 11:** [Tuần 11 - Viết báo cáo thực tập và quay demo](1.11-week11/)
 
-**Tuần 12:** [Tuần 12 - Hoàn thiện Workshop, Báo cáo & Thuyết trình tổng kết](1.12-week12/)
+**Tuần 12:** [Tuần 12 - Nộp báo cáo thực tập](1.12-week12/)
 
