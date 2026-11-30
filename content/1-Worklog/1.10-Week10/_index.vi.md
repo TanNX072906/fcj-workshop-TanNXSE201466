@@ -16,7 +16,7 @@ pre: " <b> 1.10. </b> "
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --------- | ------------ | --------------- | -------------- |
 | 2   | - Truy cập vào SES đăng ký Identity cho domain<br> - Điền DNS Record vào DNS của nhà cung cấp domain<br> - Gửi yêu cầu truy cập môi trường Production | 16/11/2026 | 16/11/2026 |  |
-| 3   | - Kiểm thử giao diện, API, ghi nhận lỗi, và sửa lỗi| 17/11/2026 | 20/11/2026 | e |
+| 3   | - Kiểm thử giao diện, API, ghi nhận lỗi, và sửa lỗi | 17/11/2026 | 20/11/2026 |  |
 | 4   | - Kiểm thử giao diện, API, ghi nhận lỗi, và sửa lỗi | 17/11/2026 | 20/11/2026 |  |
 | 5   | - Kiểm thử giao diện, API, ghi nhận lỗi, và sửa lỗi | 17/11/2026 | 20/11/2026 |  |
 | 6   | - Kiểm thử giao diện, API, ghi nhận lỗi, và sửa lỗi | 17/11/2026 | 20/11/2026 |  |
